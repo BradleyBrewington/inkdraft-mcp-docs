@@ -1,0 +1,84 @@
+{
+  "kind": "request_templates_not_live_transcript",
+  "requirements": "Use an initialized, independently authorized MCP client. Replace UUID/cursor placeholders and the illustrative zero revisions with returned values. No credentials are included. Keep sinceRevision fixed across continuation calls.",
+  "requests": [
+    {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "tools/call",
+      "params": {
+        "name": "get_profile",
+        "arguments": {}
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "tools/call",
+      "params": {
+        "name": "get_document",
+        "arguments": {}
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "tools/call",
+      "params": {
+        "name": "get_full_document",
+        "arguments": {}
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "tools/call",
+      "params": {
+        "name": "get_full_document",
+        "arguments": {
+          "cursor": "RETURNED_NEXT_CURSOR"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "method": "tools/call",
+      "params": {
+        "name": "get_pages",
+        "arguments": {
+          "documentId": "RETURNED_DOCUMENT_UUID",
+          "revision": 0,
+          "pageIds": [
+            "RETURNED_PAGE_UUID"
+          ]
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 6,
+      "method": "tools/call",
+      "params": {
+        "name": "get_document_changes",
+        "arguments": {
+          "documentId": "COMPLETED_READ_DOCUMENT_UUID",
+          "sinceRevision": 0
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 7,
+      "method": "tools/call",
+      "params": {
+        "name": "get_document_changes",
+        "arguments": {
+          "documentId": "COMPLETED_READ_DOCUMENT_UUID",
+          "sinceRevision": 0,
+          "cursor": "RETURNED_NEXT_CURSOR"
+        }
+      }
+    }
+  ]
+}

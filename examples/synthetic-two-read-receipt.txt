@@ -1,0 +1,49 @@
+{
+  "experiment": "two-read-v1",
+  "evidenceType": "synthetic_protocol_only",
+  "testedAt": "2026-11-18T00:40:46.594Z",
+  "transport": "MCP SDK in-memory (no HTTP or OAuth)",
+  "checks": [
+    {
+      "name": "four document tools discoverable and read-only",
+      "passed": true
+    },
+    {
+      "name": "first read follows pagination and returns all five images",
+      "passed": true,
+      "pages": 5,
+      "batches": 2
+    },
+    {
+      "name": "second read contains only changed page with fresh image",
+      "passed": true,
+      "pages": 1,
+      "revisionAdvanced": true
+    },
+    {
+      "name": "reads do not write or modify document storage",
+      "passed": true
+    },
+    {
+      "name": "no-change read returns zero images",
+      "passed": true
+    },
+    {
+      "name": "stale revision is rejected instead of mixing images",
+      "passed": true
+    },
+    {
+      "name": "native editable ink excluded and images not duplicated in structured metadata",
+      "passed": true
+    },
+    {
+      "name": "switching documents requires a new full read",
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "No consumer LLM was invoked.",
+    "No physical iPad, handwriting recognition, sync latency, OAuth, billing, acquisition or retention was tested."
+  ],
+  "result": "passed"
+}
