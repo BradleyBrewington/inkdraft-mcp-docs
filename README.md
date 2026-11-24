@@ -1,5 +1,7 @@
 # InkDraft: iPad handwriting that ChatGPT and Claude can read
 
+[![InkDraft MCP connector](https://glama.ai/mcp/connectors/org.inkdraft/inkdraft/badges/score.svg)](https://glama.ai/mcp/connectors/org.inkdraft/inkdraft)
+
 **InkDraft** is an iPad notebook app for Apple Pencil handwriting. It makes the
 currently open, synced document available, read-only, to a separately authorized
 AI assistant such as **ChatGPT** or **Claude** through a remote **MCP**
@@ -12,6 +14,7 @@ ask for a fresh read without taking or uploading another screenshot.
 - Claude directory listing: https://claude.ai/directory/inkdraft
 - ChatGPT listing: https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457
 - MCP Registry name: `org.inkdraft/inkdraft`
+- Glama connector: https://glama.ai/mcp/connectors/org.inkdraft/inkdraft
 - Remote MCP endpoint (Streamable HTTP + OAuth): `https://inkdraft-accounts-565660877538.us-central1.run.app/mcp`
 
 This repository is documentation only. It contains no server code and no keys.
