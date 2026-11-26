@@ -48,6 +48,8 @@ layout into a website draft with a coding agent
 - Gemini: consumer Gemini compatibility has not been established.
 
 Using Claude? See [Apple Pencil notes with Claude](https://inkdraft.org/apple-pencil-notes-claude).
+Using Obsidian or Anki? See [handwritten notes into an Obsidian vault](https://inkdraft.org/handwritten-notes-to-obsidian)
+and [handwritten notes to Anki flashcards](https://inkdraft.org/handwritten-notes-to-anki).
 Building with MCP? See the [iPad handwriting MCP server overview](https://inkdraft.org/ipad-handwriting-mcp-server)
 (server URL, OAuth, tools, and client setup for Claude Code, Codex and other MCP clients).
 
