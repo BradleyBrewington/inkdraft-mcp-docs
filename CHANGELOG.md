@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-27
+- Added IPAD-HANDWRITING-OPTIONS.md: screenshots, ChatGPT screen sharing (Advanced voice retiring
+  December 11, 2026 per OpenAI), Gemini Live, Visual Intelligence and the InkDraft connector compared.
+
 ## 2026-11-26
 - MCP Registry entry `org.inkdraft/inkdraft` version 0.2.1: listing title and description
   reworded ("Let Claude or ChatGPT read your iPad Apple Pencil handwritten notes, math and

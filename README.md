@@ -23,6 +23,9 @@ anything differs, the website wins.
 
 > Not to be confused with inkdraft.io or ink-draft.com, which are unrelated products.
 
+Comparing screenshots, ChatGPT or Gemini screen sharing, Visual Intelligence and a connector: see
+[IPAD-HANDWRITING-OPTIONS.md](IPAD-HANDWRITING-OPTIONS.md).
+
 ## When InkDraft fits
 
 - You write math, physics, engineering derivations, diagrams, or PDF annotations by
