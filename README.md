@@ -2,12 +2,16 @@
 
 [![InkDraft MCP connector](https://glama.ai/mcp/connectors/org.inkdraft/inkdraft/badges/score.svg)](https://glama.ai/mcp/connectors/org.inkdraft/inkdraft)
 
-**InkDraft** is an iPad notebook app for Apple Pencil handwriting. It makes the
+**InkDraft** is an iPad notebook app for Apple Pencil handwriting, listed in
+[Claude's connector directory](https://claude.ai/directory/inkdraft) and as a
+[ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457). It makes the
 currently open, synced document available, read-only, to a separately authorized
 AI assistant such as **ChatGPT** or **Claude** through a remote **MCP**
 (Model Context Protocol) connector. The assistant receives the original page
 images, so you can write a step, ask about it, correct the handwriting on iPad, and
 ask for a fresh read without taking or uploading another screenshot.
+Free notebook; iPadOS 18 or later; read-only; sync and assistant access via InkDraft Cloud,
+$11.99/year in the US.
 
 - Website: https://inkdraft.org
 - App Store (US): https://apps.apple.com/us/app/inkdraft/id6814674280
