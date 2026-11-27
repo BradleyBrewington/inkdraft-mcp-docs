@@ -47,7 +47,7 @@ Scopes: `paper.read` (required), `offline_access` (where supported).
 Codex CLI:
 
 ```
-codex mcp add inkdraft --url https://inkdraft-accounts-565660877538.us-central1.run.app/mcp
+codex mcp add inkdraft --url https://inkdraft-accounts-565660877538.us-central1.run.app/mcp --oauth-client-id https://inkdraft.org/oauth/codex-client.json
 codex mcp login inkdraft --scopes paper.read,offline_access
 ```
 
