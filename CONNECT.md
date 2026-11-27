@@ -51,6 +51,25 @@ codex mcp add inkdraft --url https://inkdraft-accounts-565660877538.us-central1.
 codex mcp login inkdraft --scopes paper.read,offline_access
 ```
 
+Gemini CLI: add this to `~/.gemini/settings.json`, then run `/mcp auth inkdraft` inside Gemini CLI.
+
+```json
+{
+  "mcpServers": {
+    "inkdraft": {
+      "httpUrl": "https://inkdraft-accounts-565660877538.us-central1.run.app/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "https://inkdraft.org/oauth/gemini-cli-client.json",
+        "scopes": ["paper.read", "offline_access"]
+      }
+    }
+  }
+}
+```
+
+The Codex and Gemini CLI client IDs are InkDraft's shared public clients; there is no secret. The Gemini app is not supported yet.
+
 Credential-free discovery check (an unauthenticated request should return HTTP 401
 with a `WWW-Authenticate` challenge pointing to protected-resource metadata):
 
