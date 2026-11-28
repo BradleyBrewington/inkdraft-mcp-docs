@@ -1,0 +1,161 @@
+{
+  "identifier": "inkdraft-ipad-handwriting",
+  "name": "InkDraft — iPad Handwriting Notes for Claude & ChatGPT",
+  "version": "0.2.1",
+  "category": "productivity",
+  "description": "Hosted, read-only remote MCP server for the InkDraft Apple Pencil iPad notebook (inkdraft.org; unrelated to inkdraft.io). Lets Claude, ChatGPT, Claude Code, Codex CLI, and Gemini CLI read original full-resolution PNG page images of your currently open iPad document (handwritten math, calculus, physics diagrams, sketches, annotated lecture PDFs) and fetch only changed pages after edits.",
+  "author": "Bradley Brewington",
+  "authorUrl": "https://inkdraft.org",
+  "homepage": "https://inkdraft.org/mcp-reference",
+  "icon": "https://inkdraft.org/logo.png",
+  "cloudEndpoint": "https://inkdraft-accounts-565660877538.us-central1.run.app/mcp",
+  "tags": [
+    "ipad",
+    "apple-pencil",
+    "handwriting",
+    "note-taking",
+    "handwritten-math",
+    "calculus",
+    "pdf-annotation",
+    "claude-connector",
+    "chatgpt",
+    "obsidian",
+    "anki",
+    "remote-mcp"
+  ],
+  "prompts": [],
+  "resources": [],
+  "tools": [
+    {
+      "name": "get_profile",
+      "title": "Identify connected account",
+      "description": "Identify the InkDraft account linked to this connection, including signInMethod, lastSyncedAt, syncedDocument, and cloudAccess status.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "Identify connected account",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "get_document",
+      "title": "Current document metadata",
+      "description": "Read metadata and all ordered page IDs for the one automatically synced iPad document, including unchanged pages. No images are returned. Use get_full_document to read the entire document, or get_pages for selected pages.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "Current document metadata",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "get_full_document",
+      "title": "Read the entire document",
+      "description": "Read every page of the current synced iPad document in order as original full-resolution PNG images, including pages that were not recently edited. Call with no arguments to start, then call with each returned nextCursor until complete=true and nextCursor=null.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "cursor": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2048
+          }
+        },
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "Read the entire document",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "get_pages",
+      "title": "Read document pages",
+      "description": "Read up to four original current page images (image/png) at an exact document revision. Follow remainingPageIds; retry from get_document on revision_conflict.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "documentId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "pageIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uuid"
+            },
+            "minItems": 1,
+            "maxItems": 4
+          }
+        },
+        "required": [
+          "documentId",
+          "revision",
+          "pageIds"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "Read document pages",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "get_document_changes",
+      "title": "Read changed pages only",
+      "description": "Incremental update only after your conversation has already read the full document. Returns original PNG images solely for added or modified pages, plus deleted page IDs, title, and pageOrder. Follow nextCursor to completion before advancing your baseline.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "documentId": {
+            "type": "string",
+            "format": "uuid"
+          },
+          "sinceRevision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "cursor": {
+            "type": "string",
+            "maxLength": 2048
+          }
+        },
+        "required": [
+          "documentId",
+          "sinceRevision"
+        ],
+        "additionalProperties": false
+      },
+      "annotations": {
+        "title": "Read changed pages only",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ]
+}

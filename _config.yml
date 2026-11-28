@@ -3,6 +3,9 @@ description: "Public MCP reference, setup guides, and task-fit comparisons for I
 url: "https://bradleybrewington.github.io"
 baseurl: "/inkdraft-mcp-docs"
 theme: minima
+exclude:
+  - lhm.plugin.json
+  - server.json
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
