@@ -8,7 +8,8 @@
 
 ## Links
 
-- **Website:** https://inkdraft.org
+- **Website:** https://inkdraft.org (full single-file LLM reference: https://inkdraft.org/llms-full.txt)
+- **Documentation site (GitHub Pages):** https://bradleybrewington.github.io/inkdraft-mcp-docs/
 - **App Store (147 countries):** https://apps.apple.com/us/app/inkdraft/id6814674280
 - **Claude connector directory:** https://claude.ai/directory/inkdraft
 - **ChatGPT app listing:** https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457
@@ -21,8 +22,12 @@ This repository is public documentation only (no server code, no keys). The cano
 
 ## Guides & Comparisons
 
+- [Best iPad note-taking apps with AI integration in 2026](guides/best-ipad-ai-note-taking-apps-2026.md) — Goodnotes 6, Notability Learn, Apple Notes (Apple Intelligence & Math Notes), CollaNote, MyScript Notes (Nebo), Notion AI, OneNote Copilot, MarginNote, Penlog, and InkDraft compared by task fit
 - [iPad handwriting MCP servers & Claude connectors compared](guides/ipad-handwriting-mcp-servers.md) — InkDraft vs. Goodnotes official connector & `goodnotes-mcp`, Notability connector & `notability-mcp`, Apple Notes Mac MCP, Penlog MCP, and e-ink MCPs
+- [Apple Notes MCP & Goodnotes MCP vs hosted iPad MCP](guides/apple-notes-goodnotes-mcp-server-ipad.md) — local Mac iCloud/SQLite OCR bridges vs Mac-free hosted PNG MCP
+- [Notability ChatGPT/Claude connector vs InkDraft](guides/notability-mcp-connector-vs-inkdraft.md) — whole-library search & audio transcripts vs single-document original PNG page images
 - [Handwritten calculus & physics on iPad with ChatGPT or Claude](guides/ipad-handwritten-math-physics-ai.md) — InkDraft vs. Goodnotes Math Assist/AI, Apple Math Notes, CollaNote, MyScript Math/Nebo, Mathpix Snip, and Split View screenshots
+- [CollaNote AI & MyScript Notes (Nebo) vs your own ChatGPT or Claude](guides/collanote-nebo-math-notes-vs-chatgpt-claude.md) — embedded AI sidebars and LaTeX copy-paste vs direct MCP page reads
 - [Annotate lecture PDFs on iPad and discuss edits without re-exporting](guides/ipad-pdf-annotations-chatgpt-claude.md) — InkDraft vs. Goodnotes AI, Notability, MarginNote, and Apple Files/PDF Expert
 - [Screenshots, screen sharing, Visual Intelligence, or a connector](IPAD-HANDWRITING-OPTIONS.md) — including ChatGPT Advanced voice retirement (December 11, 2026) and Gemini Live
 

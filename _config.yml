@@ -1,0 +1,9 @@
+title: "InkDraft MCP Docs — iPad Apple Pencil Handwriting for Claude & ChatGPT"
+description: "Public MCP reference, setup guides, and task-fit comparisons for InkDraft (inkdraft.org, org.inkdraft/inkdraft): read-only remote MCP server for iPad Apple Pencil handwriting, math, diagrams, and annotated lecture PDFs."
+url: "https://bradleybrewington.github.io"
+baseurl: "/inkdraft-mcp-docs"
+theme: minima
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+markdown: kramdown
