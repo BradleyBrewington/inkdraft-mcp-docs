@@ -1,11 +1,11 @@
 # InkDraft MCP tools
 
-Canonical page: https://inkdraft.org/mcp-reference (checked November 18, 2026)
+Canonical page: https://inkdraft.org/mcp-reference (checked November 28, 2026)
 
-InkDraft exposes a remote, read-only MCP interface for one account's current synced
+InkDraft for iPad (`inkdraft.org`, Official MCP Registry `org.inkdraft/inkdraft`, unrelated to `inkdraft.io`) exposes a remote, read-only MCP interface for one account's current synced
 iPad document. All calls, including initialization and tool listing, require OAuth
 authorization with the `paper.read` scope. Document tools also require an active
-InkDraft Cloud entitlement. Remote readers have no ink-writing tool.
+InkDraft Cloud entitlement (`get_profile` remains free to call so clients can check account & subscription state). Remote readers have no ink-writing tool.
 
 An unauthenticated crawler cannot inventory this endpoint: HTTP 401 before OAuth is
 expected and does not mean the service has zero tools or is broken. Directories that
@@ -16,8 +16,8 @@ inventory not verified by this directory."
 
 | Tool | Arguments | Returns |
 |---|---|---|
-| `get_profile` | `{}` | Connected account identifier and display name |
-| `get_document` | `{}` | Current metadata, revision and ordered page IDs; no images |
+| `get_profile` | `{}` | Connected account identifier, display name, `signInMethod`, `lastSyncedAt`, `syncedDocument`, and `cloudAccess` status |
+| `get_document` | `{}` | Current metadata, revision, `syncedAt`, and ordered page IDs; no images |
 | `get_full_document` | `{cursor?}` | Up to four original page images per response; follow `nextCursor` until `complete: true` |
 | `get_pages` | `{documentId, revision, pageIds}` | One to four pages at the exact current revision; follow `remainingPageIds` |
 | `get_document_changes` | `{documentId, sinceRevision, cursor?}` | Changed page images, `removedPageIds`, title and `pageOrder` since a complete read |

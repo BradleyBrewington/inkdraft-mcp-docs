@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.inkdraft/inkdraft",
+  "title": "InkDraft - iPad handwriting notes",
+  "description": "Let Claude or ChatGPT read your iPad Apple Pencil handwritten notes, math and annotated PDFs.",
+  "version": "0.2.1",
+  "websiteUrl": "https://inkdraft.org/mcp-reference",
+  "repository": {
+    "url": "https://github.com/BradleyBrewington/inkdraft-mcp-docs",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://inkdraft-accounts-565660877538.us-central1.run.app/mcp"
+    }
+  ]
+}

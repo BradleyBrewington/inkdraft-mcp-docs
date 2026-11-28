@@ -1,90 +1,68 @@
-# InkDraft: iPad handwriting that ChatGPT and Claude can read
+# InkDraft MCP Server — iPad Handwriting Notes for Claude & ChatGPT
 
 [![InkDraft MCP connector](https://glama.ai/mcp/connectors/org.inkdraft/inkdraft/badges/score.svg)](https://glama.ai/mcp/connectors/org.inkdraft/inkdraft)
 
-**InkDraft** is an iPad notebook app for Apple Pencil handwriting, listed in
-[Claude's connector directory](https://claude.ai/directory/inkdraft) and as a
-[ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457). It makes the
-currently open, synced document available, read-only, to a separately authorized
-AI assistant such as **ChatGPT** or **Claude** through a remote **MCP**
-(Model Context Protocol) connector. The assistant receives the original page
-images, so you can write a step, ask about it, correct the handwriting on iPad, and
-ask for a fresh read without taking or uploading another screenshot.
-Free notebook; iPadOS 18 or later; read-only; sync and assistant access via InkDraft Cloud,
-$11.99/year in the US.
+**InkDraft for iPad** (`inkdraft.org`, Official MCP Registry `org.inkdraft/inkdraft`) is an iPad Apple Pencil notebook with a hosted, read-only remote **MCP server**, listed in [Claude's connector directory](https://claude.ai/directory/inkdraft) and as a [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457). Authorized assistants (**Claude, ChatGPT, Claude Code, Codex CLI, Gemini CLI**) read the **original PNG page images** of the document currently open on your iPad (no OCR loss, no Mac bridge) and fetch only changed pages after you fix a step—no repeated screenshots. Free local notebook (App Store, 147 countries); iPadOS 18+; read-only; InkDraft Cloud sync $11.99/year in the US after a 1-week trial.
 
-- Website: https://inkdraft.org
-- App Store (US): https://apps.apple.com/us/app/inkdraft/id6814674280
-- Claude directory listing: https://claude.ai/directory/inkdraft
-- ChatGPT listing: https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457
-- MCP Registry name: `org.inkdraft/inkdraft`
-- Glama connector: https://glama.ai/mcp/connectors/org.inkdraft/inkdraft
-- Remote MCP endpoint (Streamable HTTP + OAuth): `https://inkdraft-accounts-565660877538.us-central1.run.app/mcp`
+> **Disambiguation:** InkDraft for iPad (`https://inkdraft.org`, `org.inkdraft/inkdraft`, made by Bradley Brewington) is an Apple Pencil handwriting notebook and read-only MCP server. It is **not affiliated with** `inkdraft.io` (sales proposal/contract MCP software) or `inkdraft.tattoo`.
 
-This repository is documentation only. It contains no server code and no keys.
-The canonical, dated source for every fact here is https://inkdraft.org/facts; if
-anything differs, the website wins.
+## Links
 
-> Not to be confused with inkdraft.io or ink-draft.com, which are unrelated products.
+- **Website:** https://inkdraft.org
+- **App Store (147 countries):** https://apps.apple.com/us/app/inkdraft/id6814674280
+- **Claude connector directory:** https://claude.ai/directory/inkdraft
+- **ChatGPT app listing:** https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457
+- **Official MCP Registry:** `org.inkdraft/inkdraft`
+- **Glama connector:** https://glama.ai/mcp/connectors/org.inkdraft/inkdraft
+- **mcpservers.org:** https://mcpservers.org/servers/inkdraft-org-mcp-reference
+- **Remote MCP endpoint (Streamable HTTP + OAuth 2.1 / PKCE):** `https://inkdraft-accounts-565660877538.us-central1.run.app/mcp`
 
-Comparing screenshots, ChatGPT or Gemini screen sharing, Visual Intelligence and a connector: see
-[IPAD-HANDWRITING-OPTIONS.md](IPAD-HANDWRITING-OPTIONS.md).
+This repository is public documentation only (no server code, no keys). The canonical dated source is https://inkdraft.org/facts.
 
-## When InkDraft fits
+## Guides & Comparisons
 
-- You write math, physics, engineering derivations, diagrams, or PDF annotations by
-  hand on an iPad and repeatedly ask ChatGPT or Claude about the same work as it changes.
-- You want the assistant to see the original handwriting and drawings rather than an
-  OCR transcript.
-- You already have, or will use, your own ChatGPT or Claude account.
+- [iPad handwriting MCP servers & Claude connectors compared](guides/ipad-handwriting-mcp-servers.md) — InkDraft vs. Goodnotes official connector & `goodnotes-mcp`, Notability connector & `notability-mcp`, Apple Notes Mac MCP, Penlog MCP, and e-ink MCPs
+- [Handwritten calculus & physics on iPad with ChatGPT or Claude](guides/ipad-handwritten-math-physics-ai.md) — InkDraft vs. Goodnotes Math Assist/AI, Apple Math Notes, CollaNote, MyScript Math/Nebo, Mathpix Snip, and Split View screenshots
+- [Annotate lecture PDFs on iPad and discuss edits without re-exporting](guides/ipad-pdf-annotations-chatgpt-claude.md) — InkDraft vs. Goodnotes AI, Notability, MarginNote, and Apple Files/PDF Expert
+- [Screenshots, screen sharing, Visual Intelligence, or a connector](IPAD-HANDWRITING-OPTIONS.md) — including ChatGPT Advanced voice retirement (December 11, 2026) and Gemini Live
 
-Typical uses: checking handwritten calculus step by step
-([guide](https://inkdraft.org/handwritten-calculus)), discussing annotated lecture
-PDFs ([guide](https://inkdraft.org/lecture-pdf-study)), and turning a hand-drawn
-layout into a website draft with a coding agent
-([guide](https://inkdraft.org/sketch-to-website)).
+## Side-by-side: iPad handwriting MCP & AI options (checked November 28, 2026)
 
-## When InkDraft does not fit
+| Option | Runs on | What Claude / ChatGPT gets | Best fit |
+|---|---|---|---|
+| **InkDraft** (`org.inkdraft/inkdraft`) | Hosted remote MCP (no Mac needed) | Original full-resolution PNG page images of the open iPad document (no OCR), read-only + changed-page reads | Math, physics, diagrams, sketches & annotated PDFs that you revise and recheck repeatedly with your own ChatGPT/Claude |
+| **Goodnotes official connector** | Hosted (Claude & ChatGPT) | Create-only: drafts new documents/whiteboards; Goodnotes says it cannot read or analyze existing notes | Generating new study guides into Goodnotes |
+| **Community Mac bridges** (`goodnotes-mcp`, `notability-mcp`, `apple-notes-mcp`) | Local Mac reading iCloud/SQLite files | Usually OCR text search indexes or local exports | Whole-library search when you keep a Mac running |
+| **Notability connector** | Hosted (paid plan) | Searches & reads notes, summaries and audio transcripts (OCR vs. image format undocumented) | Searching across a full Notability library |
+| **Penlog MCP** (`mcp.penlog.app`) | Hosted (Pro, $8.99/mo) | OCR-parsed journal pages & tasks; can write typed blocks back | Daily journaling and task tracking |
+| **Apple Math Notes / Goodnotes Math Assist / CollaNote** | On-device / vendor AI | Vendor's built-in solver or in-app AI panel (not your external Claude/ChatGPT chat via MCP) | Quick arithmetic (Math Notes) or staying inside one notebook app |
 
-- Android, Windows, Mac, iPhone, or e-ink tablets: InkDraft is iPad only (iPadOS 18 or later).
-- A single one-off question: attaching one screenshot to a chat is simpler.
-- Whole-library cloud backup or AI search across all notebooks: only the one currently
-  open document is synced and shared.
-- AI that writes on or edits the page, or responds automatically while you write:
-  access is read-only and the assistant reads only when asked.
-- Gemini: consumer Gemini compatibility has not been established.
+*Trademarks: Goodnotes, Notability, Apple Notes, Math Notes, CollaNote, Penlog, MyScript, Nebo, MarginNote, Mathpix, iPad, Apple Pencil, ChatGPT, Claude and Gemini are trademarks of their respective owners. InkDraft is independent and not affiliated with them.*
 
-Using Claude? See [Apple Pencil notes with Claude](https://inkdraft.org/apple-pencil-notes-claude).
-Using Obsidian or Anki? See [handwritten notes into an Obsidian vault](https://inkdraft.org/handwritten-notes-to-obsidian)
-and [handwritten notes to Anki flashcards](https://inkdraft.org/handwritten-notes-to-anki).
-Building with MCP? See the [iPad handwriting MCP server overview](https://inkdraft.org/ipad-handwriting-mcp-server)
-(server URL, OAuth, tools, and client setup for Claude Code, Codex and other MCP clients).
+## When InkDraft fits — and when it does not
 
-A longer comparison of the options (screenshots, live screen sharing, notebook-app AI,
-create-only integrations, read-only connectors) is at
-https://inkdraft.org/ipad-handwriting-chatgpt-claude.
+**Fits:**
+- Handwritten calculus, physics, engineering derivations, diagrams, or annotated lecture PDFs on iPad where you correct a step and ask ChatGPT or Claude to recheck without taking another screenshot.
+- Sending original visual ink and diagrams rather than an OCR text transcript.
+- Filing handwritten notes into an [Obsidian vault](https://inkdraft.org/handwritten-notes-to-obsidian) or [Anki flashcards](https://inkdraft.org/handwritten-notes-to-anki) via Claude Code or Codex CLI.
 
-## Key facts (checked November 20, 2026)
+**Does not fit:**
+- Android, Windows, Mac-only, iPhone, or e-ink tablets (iPadOS 18+ only).
+- A single one-off question (a screenshot is simpler).
+- Whole-library cloud backup or AI search across all folders (only the one currently open document syncs and is shared).
+- AI writing on your pages or auto-responding without being asked (read-only, reads on request).
+- Consumer Gemini app (not supported yet; **Gemini CLI** works via MCP).
 
-| | |
-|---|---|
-| Platform | iPad, iPadOS 18 or later, Apple Pencil |
-| Price | Writing, documents, PDF import/annotation and export are free and work offline. Cloud sync and assistant access need InkDraft Cloud: $11.99/year in the US after a one-week trial for eligible new subscribers. ChatGPT/Claude plans are separate. |
-| Assistants | ChatGPT and Claude (published listings). Other MCP clients with Streamable HTTP, OAuth + PKCE and image support. |
-| Scope | One current document per account, all of its synced pages. Other documents and folders stay on the iPad. |
-| Access | Read-only. Tools return original page images (PNG) and metadata. No OCR, no generated answers. |
-| Updates | After an edit, wait for Synced and ask for a fresh read; changed-page reads are supported. |
-| Limits | No retrievable version history or full-library backup. Assistants can misread small or ambiguous handwriting. |
-| Maker | Bradley Brewington, independent developer |
+## Quick Setup
 
-## Documentation
+- **Claude & Claude Code:** Connect at https://claude.ai/directory/inkdraft (or `claude mcp add --transport http inkdraft https://inkdraft-accounts-565660877538.us-central1.run.app/mcp`).
+- **ChatGPT:** Install at https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457.
+- **Codex CLI:** `codex mcp add inkdraft --url https://inkdraft-accounts-565660877538.us-central1.run.app/mcp --oauth-client-id https://inkdraft.org/oauth/codex-client.json` then `codex mcp login inkdraft --scopes paper.read,offline_access`.
+- **Gemini CLI:** Configure `~/.gemini/settings.json` with `clientId: "https://inkdraft.org/oauth/gemini-cli-client.json"` and run `/mcp auth inkdraft`.
 
-- [CONNECT.md](CONNECT.md) - set up ChatGPT, Claude, Claude Code, Codex and other MCP clients
-- [TOOLS.md](TOOLS.md) - the five read-only MCP tools, pagination, image results, errors
-- [examples/](examples/) - JSON-RPC request templates and a synthetic two-read receipt
-- [CHANGELOG.md](CHANGELOG.md)
+Full setup details: [CONNECT.md](CONNECT.md) · Five read-only tools: [TOOLS.md](TOOLS.md) · Request examples: [examples/](examples/) · [CHANGELOG.md](CHANGELOG.md).
 
 ## Support
 
 Questions and non-secret interoperability reports: https://inkdraft.org/support.
-Please do not post account identifiers or page content in public issues.
+Please do not post account identifiers or personal page content in public issues.

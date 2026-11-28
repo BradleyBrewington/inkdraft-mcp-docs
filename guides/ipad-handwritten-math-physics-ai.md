@@ -1,0 +1,27 @@
+# Handwritten Calculus & Physics on iPad with ChatGPT or Claude (No Repeated Screenshots)
+
+Canonical pages: https://inkdraft.org/ipad-handwritten-math-physics-chatgpt-claude and https://inkdraft.org/handwritten-calculus (checked November 28, 2026). Written by Bradley Brewington, maker of InkDraft for iPad (`inkdraft.org`, unrelated to `inkdraft.io`).
+
+**Short answer:** If you study calculus or physics on an iPad with Apple Pencil and want **your own ChatGPT or Claude** to inspect your handwritten equations and diagrams—then recheck them after you fix a step without taking another screenshot—**InkDraft** (`inkdraft.org`, listed in [Claude's connector directory](https://claude.ai/directory/inkdraft) and as a [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457)) sends original page images of your open document and fetches only changed pages after each edit. Free local notebook (App Store, 147 countries); iPadOS 18+; read-only; sync $11.99/year (US).
+
+## Practical workflows compared
+
+| App / workflow | Uses your ChatGPT or Claude chat? | Preserves diagrams & multi-step derivations? | After you correct a step | Key limitation |
+|---|---|---|---|---|
+| **[InkDraft](https://inkdraft.org/handwritten-calculus)** (iPad + MCP connector) | Yes — direct official connector in Claude & ChatGPT | Yes — original PNG page images (free-body diagrams, vectors, integrals, margin notes) | Wait for **Synced**, ask assistant to recheck (`get_document_changes`) | Shares only the currently open document; read-only; iPadOS 18+; no built-in AI; consumer Gemini app unsupported |
+| **[Goodnotes AI / Math Assist](https://inkdraft.org/goodnotes-ai-vs-chatgpt-claude)** | No — built-in AI runs on Goodnotes' service/credits; Goodnotes' ChatGPT/Claude connector is create-only | Math Assist solves equations; Ask Goodnotes reads notebook pages | Ask again inside Goodnotes | Cannot use your own ChatGPT/Claude subscription to read existing notes |
+| **CollaNote** | In-app AI sidebar inside CollaNote rather than an external MCP connector | Handwriting notebook with AI pen & calculator | Re-select or prompt inside CollaNote | Stays inside CollaNote's sidebar rather than your main Claude/ChatGPT threads |
+| **[Apple Math Notes](https://inkdraft.org/apple-math-notes-calculus)** (iPadOS Notes/Calculator) | No — native Apple engine | Arithmetic, variables, graphs & units | Updates numeric results live | Apple's guide lists no derivatives, integrals, limits, or step-by-step error checking |
+| **MyScript Math / Nebo** | No — built-in handwriting math engine | Strong math recognition | Edit strokes inside app | Separate from your ChatGPT or Claude conversation |
+| **[Mathpix Snip](https://inkdraft.org/handwriting-to-latex-chatgpt-claude)** | Indirect — convert to LaTeX and paste into ChatGPT/Claude | Precise symbols for equations; not built for free-body diagrams or arrows | Re-snip, convert, and paste again | Free plan is 10 images/month (Pro $4.99/mo); manual loop on every fix |
+| **[ChatGPT / Gemini screen sharing](https://inkdraft.org/chatgpt-screen-sharing-ipad)** | Yes (voice mode only) | Visible screen area at screen resolution | Live while broadcast runs | OpenAI says ChatGPT Advanced voice retires December 11, 2026 (Live voice has no screen sharing); Gemini Live leaves no attached page for a text thread |
+| **[Split View screenshots](https://inkdraft.org/screenshot-or-inkdraft)** | Yes (any AI app) | Yes | Take and upload a new screenshot each time | Tedious over multi-step derivations; best for one-off questions |
+
+## Example calculus & physics prompt loop
+
+1. Write the problem, diagram, and numbered steps in InkDraft on iPad; wait for **Synced**.
+2. Ask ChatGPT or Claude: *"Read my entire InkDraft document. Transcribe my numbered steps and free-body diagram first, flag any unclear symbols, then identify the first invalid step without finishing the problem."*
+3. Correct that step on iPad with Apple Pencil and wait for **Synced**.
+4. Ask: *"I fixed step 3—read what changed and check whether the rest of the derivation holds."*
+
+*Trademarks: Goodnotes, CollaNote, Apple, Math Notes, iPad, Apple Pencil, MyScript, Nebo, Mathpix, Snip, ChatGPT, Claude and Gemini are trademarks of their respective owners. InkDraft is independent and not affiliated with them.*
