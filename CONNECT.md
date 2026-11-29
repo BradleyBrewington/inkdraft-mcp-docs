@@ -1,6 +1,6 @@
 # Connect InkDraft to ChatGPT, Claude, Claude Code, Codex CLI, or Gemini CLI
 
-Canonical page: https://inkdraft.org/connect (checked November 28, 2026)
+Canonical page: [Connect InkDraft](https://inkdraft.org/connect).
 
 Sign into the **same InkDraft sign-in method** (Apple, Google, or email) and account on your iPad and when connecting your assistant. Your ChatGPT or Claude account can use a different email. Apple, Google and email sign-ins create separate InkDraft accounts even when they share an email address.
 
@@ -9,7 +9,7 @@ Sign into the **same InkDraft sign-in method** (Apple, Google, or email) and acc
 1. [Get InkDraft from the App Store](https://apps.apple.com/us/app/inkdraft/id6814674280) (available in 147 countries; requires iPadOS 18 or later).
 2. Open the app, sign in, and activate or restore InkDraft Cloud in **Account & connections** ($11.99/year in the US after a one-week trial; local notebook is free).
 3. Open or create a document, write with Apple Pencil or import a PDF, and wait for **Synced**. Only the currently open document is shared.
-4. Connect any client below. Each connection is independent.
+4. Choose the ChatGPT or Claude listing below, or review the separate developer setup recipes. Each connection is independent.
 
 ## 2. ChatGPT
 
@@ -18,13 +18,15 @@ Sign into the **same InkDraft sign-in method** (Apple, Google, or email) and acc
 3. Sign in with the same InkDraft method and account as your iPad and allow `paper.read`.
 4. Start a new chat and ask: *Read my entire InkDraft document.*
 
-If installed tools are unavailable, start a new chat and select InkDraft with `@`.
+If the link opens the general Plugins page instead, use the [Connect page](https://inkdraft.org/connect) in Safari and follow its ChatGPT button. If installed tools are unavailable, start a new chat and select InkDraft with `@`. Workspace policies can affect availability.
 
 ## 3. Claude (claude.ai & Claude apps)
 
 1. Open the [InkDraft Claude connector directory listing](https://claude.ai/directory/inkdraft) and choose **Connect**.
 2. Sign in with the same InkDraft method and account as your iPad and allow `paper.read`.
 3. Enable InkDraft in your conversation and ask: *Read my entire InkDraft document.*
+
+On a Claude Team or Enterprise workspace, if the listing shows **Request** instead of **Connect**, ask your workspace owner to enable InkDraft. If requests are unavailable, check with the owner. Once enabled, follow the normal InkDraft sign-in and conversation steps above. See [Claude’s connector instructions](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities).
 
 ## 4. Claude Code
 
@@ -49,7 +51,7 @@ codex mcp login inkdraft --scopes paper.read,offline_access
 
 ## 6. Gemini CLI
 
-Add to `~/.gemini/settings.json`, then run `/mcp auth inkdraft` inside Gemini CLI (note: the consumer Gemini app is not supported yet):
+This legacy recipe assumes [supported Gemini CLI model access](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/), which is separate from InkDraft authorization. An end-to-end InkDraft image read in this client is not verified here, and the consumer Gemini app is not supported. If using the recipe, add the following to `~/.gemini/settings.json`, then run `/mcp auth inkdraft` inside Gemini CLI:
 
 ```json
 {
@@ -71,6 +73,10 @@ Add to `~/.gemini/settings.json`, then run `/mcp auth inkdraft` inside Gemini CL
 - **Endpoint (Streamable HTTP):** `https://inkdraft-accounts-565660877538.us-central1.run.app/mcp`
 - **Auth:** OAuth 2.1 with RFC 9728 protected-resource metadata discovery, PKCE S256, scopes `paper.read` (and `offline_access` where supported). Leave bearer token and custom header fields empty.
 - **Requirement:** The client must pass MCP `type: "image"` (`image/png`) content blocks to a vision-capable model.
+
+## Check that a new edit is visible
+
+With a non-sensitive document open on your iPad, wait for **Synced**. Ask the connected chat to read the document and give its revision. Change one page, wait for **Synced** again, and ask the same chat to read the changed page. Don’t include the new answer in the prompt. A connection or revision number alone does not prove that the assistant read the new ink.
 
 ## Troubleshooting
 
