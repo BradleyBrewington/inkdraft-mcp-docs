@@ -65,7 +65,7 @@ This repository is public documentation only (no server code, no keys). The cano
 - **Codex CLI:** `codex mcp add inkdraft --url https://inkdraft-accounts-565660877538.us-central1.run.app/mcp --oauth-client-id https://inkdraft.org/oauth/codex-client.json` then `codex mcp login inkdraft --scopes paper.read,offline_access`.
 - **Gemini CLI:** Configure `~/.gemini/settings.json` with `clientId: "https://inkdraft.org/oauth/gemini-cli-client.json"` and run `/mcp auth inkdraft`.
 
-Full setup details: [CONNECT.md](CONNECT.md) · Five read-only tools: [TOOLS.md](TOOLS.md) · Request examples: [examples/](examples/) · [CHANGELOG.md](CHANGELOG.md).
+Full setup details: [CONNECT.md](CONNECT.md) · Five read-only tools: [TOOLS.md](TOOLS.md) · Request examples: [JSON-RPC request examples](examples/mcp-call-examples.txt) · [CHANGELOG.md](CHANGELOG.md).
 
 ## Support
 
