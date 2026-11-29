@@ -2,13 +2,13 @@
 
 [![InkDraft MCP connector](https://glama.ai/mcp/connectors/org.inkdraft/inkdraft/badges/score.svg)](https://glama.ai/mcp/connectors/org.inkdraft/inkdraft)
 
-**InkDraft for iPad** (`inkdraft.org`, Official MCP Registry `org.inkdraft/inkdraft`) is an iPad Apple Pencil notebook with a hosted, read-only remote **MCP server**, listed in [Claude's connector directory](https://claude.ai/directory/inkdraft) and as a [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457). Authorized assistants (**Claude, ChatGPT, Claude Code, Codex CLI, Gemini CLI**) read the **original PNG page images** of the document currently open on your iPad (no OCR loss, no Mac bridge) and fetch only changed pages after you fix a step—no repeated screenshots. Free local notebook (App Store, 147 countries); iPadOS 18+; read-only; InkDraft Cloud sync $11.99/year in the US after a 1-week trial.
+**InkDraft for iPad** (`inkdraft.org`, Official MCP Registry `org.inkdraft/inkdraft`) is an iPad Apple Pencil notebook with a hosted, read-only remote **MCP server**, listed in [Claude's connector directory](https://claude.ai/directory/inkdraft) and as a [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457). When connected and authorized, ChatGPT and Claude can read the **original PNG page images** of the document currently open on your iPad (no OCR loss, no Mac bridge) and fetch only changed pages after you fix a step—no repeated screenshots. Free local notebook (App Store, 147 countries); iPadOS 18+; read-only; InkDraft Cloud sync $11.99/year in the US after a 1-week trial.
 
 > **Disambiguation:** InkDraft for iPad (`https://inkdraft.org`, `org.inkdraft/inkdraft`, made by Bradley Brewington) is an Apple Pencil handwriting notebook and read-only MCP server. It is **not affiliated with** `inkdraft.io` (sales proposal/contract MCP software) or `inkdraft.tattoo`.
 
 ## Links
 
-- **Website:** https://inkdraft.org (full single-file LLM reference: https://inkdraft.org/llms-full.txt)
+- **Website:** [InkDraft for iPad](https://inkdraft.org/) · [plain-text product and connector reference](https://inkdraft.org/llms-full.txt)
 - **Documentation site (GitHub Pages):** https://bradleybrewington.github.io/inkdraft-mcp-docs/
 - **App Store (147 countries):** https://apps.apple.com/us/app/inkdraft/id6814674280
 - **Claude connector directory:** https://claude.ai/directory/inkdraft
@@ -18,7 +18,7 @@
 - **mcpservers.org:** https://mcpservers.org/servers/inkdraft-org-mcp-reference
 - **Remote MCP endpoint (Streamable HTTP + OAuth 2.1 / PKCE):** `https://inkdraft-accounts-565660877538.us-central1.run.app/mcp`
 
-This repository is public documentation only (no server code, no keys). The canonical dated source is https://inkdraft.org/facts.
+This repository contains public documentation, not the server implementation or private credentials. See the [canonical, dated product facts](https://inkdraft.org/facts).
 
 ## Guides & Comparisons
 
@@ -56,14 +56,14 @@ This repository is public documentation only (no server code, no keys). The cano
 - A single one-off question (a screenshot is simpler).
 - Whole-library cloud backup or AI search across all folders (only the one currently open document syncs and is shared).
 - AI writing on your pages or auto-responding without being asked (read-only, reads on request).
-- Consumer Gemini app (not supported yet; **Gemini CLI** works via MCP).
+- Consumer Gemini app (not supported). The separate Gemini CLI MCP recipe is documented below, but its end-to-end InkDraft workflow is not verified here.
 
 ## Quick Setup
 
 - **Claude & Claude Code:** Connect at https://claude.ai/directory/inkdraft (or `claude mcp add --transport http inkdraft https://inkdraft-accounts-565660877538.us-central1.run.app/mcp`).
 - **ChatGPT:** Install at https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457.
 - **Codex CLI:** `codex mcp add inkdraft --url https://inkdraft-accounts-565660877538.us-central1.run.app/mcp --oauth-client-id https://inkdraft.org/oauth/codex-client.json` then `codex mcp login inkdraft --scopes paper.read,offline_access`.
-- **Gemini CLI:** Configure `~/.gemini/settings.json` with `clientId: "https://inkdraft.org/oauth/gemini-cli-client.json"` and run `/mcp auth inkdraft`.
+- **Gemini CLI:** Configure `~/.gemini/settings.json` with `clientId: "https://inkdraft.org/oauth/gemini-cli-client.json"` and run `/mcp auth inkdraft`. This recipe assumes you already have supported Gemini CLI model access. Gemini CLI model access and InkDraft MCP authorization are separate; this is not a verified end-to-end integration. [Google lists which Gemini CLI access paths remain available](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/).
 
 Full setup details: [CONNECT.md](CONNECT.md) · Five read-only tools: [TOOLS.md](TOOLS.md) · Request examples: [JSON-RPC request examples](examples/mcp-call-examples.txt) · [CHANGELOG.md](CHANGELOG.md).
 
