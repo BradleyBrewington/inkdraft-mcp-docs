@@ -3,7 +3,7 @@
   "name": "InkDraft — iPad Handwriting Notes for Claude & ChatGPT",
   "version": "0.2.1",
   "category": "productivity",
-  "description": "Hosted, read-only remote MCP server for the InkDraft Apple Pencil iPad notebook (inkdraft.org; unrelated to inkdraft.io). Lets Claude, ChatGPT, Claude Code, Codex CLI, and Gemini CLI read original full-resolution PNG page images of your currently open iPad document (handwritten math, calculus, physics diagrams, sketches, annotated lecture PDFs) and fetch only changed pages after edits.",
+  "description": "InkDraft is an Apple Pencil notebook for iPad (inkdraft.org, unrelated to inkdraft.io). Its hosted, read-only MCP server lets authorized compatible assistants read original PNG images of the currently open, synced document and request changed pages after edits. Published setup covers ChatGPT and Claude.",
   "author": "Bradley Brewington",
   "authorUrl": "https://inkdraft.org",
   "homepage": "https://inkdraft.org/mcp-reference",
