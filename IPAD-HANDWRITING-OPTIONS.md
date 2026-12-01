@@ -20,6 +20,10 @@ Checked November 28, 2026. Written by Bradley Brewington, maker of InkDraft for 
 
 [Derive’s AI disclosure](https://www.derivenotes.com/ai) documents an optional connection that lets Claude on the web or in Claude Desktop search and read Derive notes. This is separate from Derive’s built-in math tutor. The disclosure does not specify whether Claude gets original full-page images or can fetch just a page you revised. InkDraft’s [document tools](https://inkdraft.org/mcp-reference) document those two operations for the one open, synced document in its ChatGPT and Claude setup. This is a documentation comparison, not a side-by-side test.
 
+### If you want the assistant to write into your notebook
+
+[Wren](https://www.wrenapp.ai/) can read the page in its own iPad app and add editable ink. Its [external connector](https://www.wrenapp.ai/docs/mcp) serves a different job: ChatGPT can send a worked example or diagram into Wren as editable ink, and Wren also documents setup as a custom connector in Claude. The published [tool reference](https://www.wrenapp.ai/docs/mcp/tools) lists note titles and page lists, not the handwriting on those pages. Consider Wren if you want AI output in the notebook; the documented connector is not a way to send your revised ink back to the chat for inspection. Documentation checked December 1, 2026; not tested on a device.
+
 ### If you need a research library or already use Noteful
 
 [ParkourNote](https://note.parkourlabs.io/apps) documents custom connections for ChatGPT and Claude that can search its research library and follow a paired page. It lists its native iPad app as still in testing. Its tool list describes transcribed pages, figures, and visible selections; it does not establish that an assistant gets a revised page of original ink as an image.
