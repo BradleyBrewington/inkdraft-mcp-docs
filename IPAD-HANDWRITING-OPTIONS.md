@@ -24,6 +24,10 @@ Checked November 28, 2026. Written by Bradley Brewington, maker of InkDraft for 
 
 [Wren](https://www.wrenapp.ai/) can read the page in its own iPad app and add editable ink. Its [external connector](https://www.wrenapp.ai/docs/mcp) serves a different job: ChatGPT can send a worked example or diagram into Wren as editable ink, and Wren also documents setup as a custom connector in Claude. The published [tool reference](https://www.wrenapp.ai/docs/mcp/tools) lists note titles and page lists, not the handwriting on those pages. Consider Wren if you want AI output in the notebook; the documented connector is not a way to send your revised ink back to the chat for inspection. Documentation checked December 1, 2026; not tested on a device.
 
+### If you want to search a handwritten journal and carry tasks forward
+
+[Penlog](https://penlog.app/) is an Apple Pencil journal with paid connections for ChatGPT and Claude. Its [tool reference](https://penlog.app/docs/tools/) documents search over transcribed handwriting, selected-page reads that return OCR and signed PNG or PDF links, and optional task write-back. Its ChatGPT compatibility `fetch` tool is documented as returning OCR text; that does not establish which tools a given chat will use or whether it displays the page image. Consider Penlog for finding past entries and managing tasks. InkDraft is read-only and limited to the open, synced document, with page images returned directly and a separate changed-page read. Documentation checked December 1, 2026; neither workflow was tested on a device for this comparison.
+
 ### If you need a research library or already use Noteful
 
 [ParkourNote](https://note.parkourlabs.io/apps) documents custom connections for ChatGPT and Claude that can search its research library and follow a paired page. It lists its native iPad app as still in testing. Its tool list describes transcribed pages, figures, and visible selections; it does not establish that an assistant gets a revised page of original ink as an image.
