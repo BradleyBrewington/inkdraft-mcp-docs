@@ -20,4 +20,10 @@ Checked November 28, 2026. Written by Bradley Brewington, maker of InkDraft for 
 
 [Derive’s AI disclosure](https://www.derivenotes.com/ai) documents an optional connection that lets Claude on the web or in Claude Desktop search and read Derive notes. This is separate from Derive’s built-in math tutor. The disclosure does not specify whether Claude gets original full-page images or can fetch just a page you revised. InkDraft’s [document tools](https://inkdraft.org/mcp-reference) document those two operations for the one open, synced document in its ChatGPT and Claude setup. This is a documentation comparison, not a side-by-side test.
 
+### If you need a research library or already use Noteful
+
+[ParkourNote](https://note.parkourlabs.io/apps) documents custom connections for ChatGPT and Claude that can search its research library and follow a paired page. It lists its native iPad app as still in testing. Its tool list describes transcribed pages, figures, and visible selections; it does not establish that an assistant gets a revised page of original ink as an image.
+
+[noteful-mcp](https://github.com/openninoor/noteful-mcp#how-it-works) is an independent beta bridge for Noteful. Its maintainer documents rendering pages from Noteful’s synced Mac library or from exported notebook files. The export route needs a fresh export after edits. The local bridge can create editable copies without changing the source notebook; it is not a built-in ChatGPT connection. These two alternatives were checked against published documentation on December 1, 2026, not tested on a device.
+
 InkDraft is listed in [Claude's connector directory](https://claude.ai/directory/inkdraft) and as a [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457). Consumer Gemini app compatibility has not been established. The separate legacy Gemini CLI setup recipe does not establish a verified end-to-end InkDraft connection. Limits and setup: [CONNECT.md](CONNECT.md), https://inkdraft.org/facts.
