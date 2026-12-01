@@ -29,7 +29,7 @@ This repository contains public documentation, not the server implementation or 
 - [Handwritten calculus & physics on iPad with ChatGPT or Claude](guides/ipad-handwritten-math-physics-ai.md) — InkDraft vs. Goodnotes Math Assist/AI, Apple Math Notes, CollaNote, MyScript Math/Nebo, Mathpix Snip, and Split View screenshots
 - [CollaNote AI & MyScript Notes (Nebo) vs your own ChatGPT or Claude](guides/collanote-nebo-math-notes-vs-chatgpt-claude.md) — embedded AI sidebars and LaTeX copy-paste vs direct MCP page reads
 - [Annotate lecture PDFs on iPad and discuss edits without re-exporting](guides/ipad-pdf-annotations-chatgpt-claude.md) — InkDraft vs. Goodnotes AI, Notability, MarginNote, and Apple Files/PDF Expert
-- [Screenshots, screen sharing, Visual Intelligence, or a connector](IPAD-HANDWRITING-OPTIONS.md) — including ChatGPT Advanced voice retirement (December 11, 2026) and Gemini Live
+- [Screenshots, screen sharing, Visual Intelligence, or a connector](IPAD-HANDWRITING-OPTIONS.md) — including [ChatGPT’s December 11 voice picker change](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt), continued screen sharing during the transition, and Gemini Live
 
 ## Side-by-side: iPad handwriting MCP & AI options (checked November 28, 2026)
 
@@ -39,7 +39,7 @@ This repository contains public documentation, not the server implementation or 
 | **Goodnotes official connector** | Hosted (Claude & ChatGPT) | Create-only: drafts new documents/whiteboards; Goodnotes says it cannot read or analyze existing notes | Generating new study guides into Goodnotes |
 | **Community Mac bridges** (`goodnotes-mcp`, `notability-mcp`, `apple-notes-mcp`) | Local Mac reading iCloud/SQLite files | Usually OCR text search indexes or local exports | Whole-library search when you keep a Mac running |
 | **Notability connector** | Hosted (paid plan) | Searches & reads notes, summaries and audio transcripts (OCR vs. image format undocumented) | Searching across a full Notability library |
-| **Penlog MCP** (`mcp.penlog.app`) | Hosted (Pro, $8.99/mo) | OCR-parsed journal pages & tasks; can write typed blocks back | Daily journaling and task tracking |
+| **[Penlog MCP](https://penlog.app/docs/tools/)** (`mcp.penlog.app`) | Hosted (Pro) | Searchable journal OCR and optional task write-back; a direct page read includes signed PNG/PDF links, while the ChatGPT compatibility fetch is documented as OCR text | Finding past entries and carrying tasks forward |
 | **Apple Math Notes / Goodnotes Math Assist / CollaNote** | On-device / vendor AI | Vendor's built-in solver or in-app AI panel (not your external Claude/ChatGPT chat via MCP) | Quick arithmetic (Math Notes) or staying inside one notebook app |
 
 *Trademarks: Goodnotes, Notability, Apple Notes, Math Notes, CollaNote, Penlog, MyScript, Nebo, MarginNote, Mathpix, iPad, Apple Pencil, ChatGPT, Claude and Gemini are trademarks of their respective owners. InkDraft is independent and not affiliated with them.*
@@ -53,7 +53,7 @@ This repository contains public documentation, not the server implementation or 
 
 **Does not fit:**
 - Android, Windows, Mac-only, iPhone, or e-ink tablets (iPadOS 18+ only).
-- A single one-off question (a screenshot is simpler).
+- A single one-off question ([take and share an iPad screenshot](https://inkdraft.org/ipad-screenshot-shortcut-chatgpt-claude) instead).
 - Whole-library cloud backup or AI search across all folders (only the one currently open document syncs and is shared).
 - AI writing on your pages or auto-responding without being asked (read-only, reads on request).
 - Consumer Gemini app (not supported). The separate Gemini CLI MCP recipe is documented below, but its end-to-end InkDraft workflow is not verified here.
