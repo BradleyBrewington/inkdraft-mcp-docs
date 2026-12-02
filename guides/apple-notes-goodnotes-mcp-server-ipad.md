@@ -8,9 +8,13 @@ Canonical page: https://inkdraft.org/apple-notes-goodnotes-mcp-server-ipad (chec
 
 | Approach | Needs a running Mac? | Works on claude.ai & iPad apps? | What the model receives |
 |---|---|---|---|
-| **[InkDraft](https://inkdraft.org/ipad-handwriting-mcp-server)** (`org.inkdraft/inkdraft`) | **No** (hosted Streamable HTTP + OAuth 2.1) | **Yes** (Claude directory, ChatGPT app, Claude Code, Codex CLI, Gemini CLI) | Original full-resolution PNG page images of the open iPad document + `get_document_changes` |
+| **[InkDraft](https://inkdraft.org/ipad-handwriting-mcp-server)** (`org.inkdraft/inkdraft`) | **No** (hosted Streamable HTTP + OAuth 2.1) | Published consumer setup for Claude and ChatGPT, subject to eligibility. See the [separate CLI recipes](https://bradleybrewington.github.io/inkdraft-mcp-docs/CONNECT.html); Gemini CLI page reads have not been verified. | Original full-resolution PNG page images of the open iPad document + `get_document_changes` |
 | **Apple Notes MCP / Desktop Extensions** | **Yes** (local macOS AppleScript / SQLite) | **No** (desktop stdio on that Mac) | Typed text & Spotlight handwriting OCR across iCloud-synced Apple Notes |
 | **Goodnotes official connector** | No (hosted) | Yes (Claude & ChatGPT) | **Create-only:** drafts new documents/whiteboards; cannot read existing library notes |
 | **Community `goodnotes-mcp`** | **Yes** (macOS Goodnotes SQLite/iCloud container) | **No** (local Mac stdio) | Local search index / OCR text across synced Goodnotes files |
+
+## Another route: Goodnotes Auto Backup to Drive
+
+[Goodnotes Auto Backup](https://support.goodnotes.com/hc/en-us/articles/7352786555279-How-to-Set-Up-Auto-Backup-in-Goodnotes) can update a flattened PDF in Google Drive on its own schedule. This is separate from the official create-only connector. [Anthropic says](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors) that Claude's Drive connector extracts text and does not process images embedded in documents. An updated file in Drive does not show that Claude saw a handwritten arrow or changed dimension; attach a fresh image directly when those marks matter. This route has not been tested here for image-only edits.
 
 *Trademarks: Apple, Apple Notes, macOS, iCloud, iPad, Apple Pencil, Goodnotes, Notability, ChatGPT, Claude and Gemini are trademarks of their respective owners. InkDraft is independent and not affiliated with them.*
