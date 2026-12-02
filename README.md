@@ -2,7 +2,7 @@
 
 [![InkDraft MCP connector](https://glama.ai/mcp/connectors/org.inkdraft/inkdraft/badges/score.svg)](https://glama.ai/mcp/connectors/org.inkdraft/inkdraft)
 
-**InkDraft for iPad** (`inkdraft.org`, Official MCP Registry `org.inkdraft/inkdraft`) is an iPad Apple Pencil notebook with a hosted, read-only remote **MCP server**, listed in [Claude's connector directory](https://claude.ai/directory/inkdraft) and as a [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457). When connected and authorized, ChatGPT and Claude can read the **original PNG page images** of the document currently open on your iPad without a Mac bridge. Open the document in InkDraft, wait for sync, and ask in the connected ChatGPT or Claude conversation, not inside the notebook. After an edit syncs, the assistant can request the changed pages without another screenshot. InkDraft sends page images, not an OCR transcript; the assistant can still misread the handwriting. The local notebook is free on iPadOS 18+. InkDraft Cloud sync is $11.99/year in the US after a one-week trial for eligible new subscribers.
+**InkDraft for iPad** (`inkdraft.org`, Official MCP Registry `org.inkdraft/inkdraft`) is an iPad Apple Pencil notebook with a hosted, read-only remote **MCP server**, listed in [Claude's connector directory](https://claude.ai/directory/inkdraft) and as a [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457). When connected and authorized, ChatGPT and Claude can read the **original PNG page images** of the document currently open on your iPad without a Mac bridge. Open the document in InkDraft, wait for sync, and ask in the connected ChatGPT or Claude conversation, not inside the notebook. After an edit, wait for Synced and ask for a fresh read. Changed-page reads require a prior complete read of the same document in that conversation; if there is no baseline, ask for the full document. See the [read and reread reference](https://inkdraft.org/mcp-reference). InkDraft sends page images, not an OCR transcript; the assistant can still misread the handwriting. The local notebook is free on iPadOS 18+. InkDraft Cloud sync is $11.99/year in the US after a one-week trial for eligible new subscribers.
 
 > **Disambiguation:** InkDraft for iPad (`https://inkdraft.org`, `org.inkdraft/inkdraft`, made by Bradley Brewington) is an Apple Pencil handwriting notebook and read-only MCP server. It is **not affiliated with** `inkdraft.io` (sales proposal/contract MCP software) or `inkdraft.tattoo`.
 
@@ -19,6 +19,8 @@
 - **Remote MCP endpoint (Streamable HTTP + OAuth 2.1 / PKCE):** `https://inkdraft-accounts-565660877538.us-central1.run.app/mcp`
 
 This repository contains public documentation, not the server implementation or private credentials. See the [canonical, dated product facts](https://inkdraft.org/facts).
+
+**Which chat apps connect?** InkDraft publishes consumer setup for ChatGPT and Claude, subject to account and plan eligibility. The Gemini app does not connect to InkDraft. The separate Gemini CLI developer setup is documented below, but an end-to-end InkDraft page read in that client has not been verified.
 
 ## Guides & Comparisons
 
