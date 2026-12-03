@@ -1,6 +1,6 @@
-# Connect InkDraft to ChatGPT, Claude, Claude Code, Codex CLI, or Gemini CLI
+# Connect InkDraft to ChatGPT or Claude
 
-Canonical page: [Connect InkDraft](https://inkdraft.org/connect).
+Canonical page: [Connect InkDraft](https://inkdraft.org/connect). This guide also includes separate developer recipes for Claude Code and Codex CLI, plus an unverified legacy Gemini CLI recipe.
 
 Sign into the **same InkDraft sign-in method** (Apple, Google, or email) and account on your iPad and when connecting your assistant. Your ChatGPT or Claude account can use a different email. Apple, Google and email sign-ins create separate InkDraft accounts even when they share an email address.
 
@@ -49,7 +49,7 @@ codex mcp add inkdraft \
 codex mcp login inkdraft --scopes paper.read,offline_access
 ```
 
-## 6. Gemini CLI
+## 6. Legacy Gemini CLI recipe (unverified)
 
 This legacy recipe assumes [supported Gemini CLI model access](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/), which is separate from InkDraft authorization. An end-to-end InkDraft image read in this client is not verified here, and the consumer Gemini app is not supported. If using the recipe, add the following to `~/.gemini/settings.json`, then run `/mcp auth inkdraft` inside Gemini CLI:
 
@@ -76,7 +76,7 @@ This legacy recipe assumes [supported Gemini CLI model access](https://developer
 
 ## Check that a new edit is visible
 
-With a non-sensitive document open on your iPad, wait for **Synced**. Ask the connected chat to read the document and give its revision. Change one page, wait for **Synced** again, and ask the same chat to read the changed page. Don’t include the new answer in the prompt. A connection or revision number alone does not prove that the assistant read the new ink.
+With a non-sensitive document open on your iPad, wait for **Synced**. Ask the connected chat to finish a full read of the document, including all page batches, before you make an edit. Change one page, wait for **Synced** again, and ask the same chat to check the changed page. Don’t include the new answer in the prompt. Verify that the response describes the new ink; a connection or revision number alone does not show that.
 
 ## Troubleshooting
 
