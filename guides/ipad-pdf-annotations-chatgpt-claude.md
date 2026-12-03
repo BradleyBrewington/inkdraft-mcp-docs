@@ -16,6 +16,12 @@ Canonical pages: https://inkdraft.org/ipad-pdf-annotations-chatgpt-claude and ht
 
 **For comparing passages across PDFs:** [LiquidText](https://apps.apple.com/us/app/liquidtext/id922765270) documents pulling excerpts into a workspace, linking them with ink, and comparing distant passages side by side. Its [AI suite page](https://law.liquidtext.net/ai-suite/) describes the ChatGPT/Claude MCP server as upcoming and lists a private beta. If you need an existing assistant chat to check a newly edited handwritten annotation, verify that separately. The beta announcement does not establish that workflow. Documentation checked December 3, 2026; no device test.
 
+## Try one PDF without moving your notebooks
+
+1. Use a non-sensitive page from the [practice pack](https://inkdraft.org/reproducibility-pack), or save a copy of one note as a PDF from [Goodnotes](https://support.goodnotes.com/hc/en-us/articles/7353742824975-Export-documents-or-pages) or [Notability](https://support.gingerlabs.com/en-us/articles/16300163-sharing-notes). In Goodnotes, include annotations if you want the existing ink to appear. Open the exported PDF first and check that the writing you need is visible.
+2. Import the copy into InkDraft from Files or the iPad share sheet. Keep the original in your existing app. PDF import brings in the page as a background; make new Pencil marks in InkDraft. You can try this part without Cloud.
+3. If you want the connected check, [set up InkDraft Cloud and ChatGPT or Claude](../CONNECT.md). Wait for **Synced**, ask for a full read, then change one new mark. Wait for **Synced** again and ask the same chat what changed without telling it the answer. The PDF copy is not a live link to the source notebook.
+
 ## Key InkDraft PDF facts & limits
 
 - Imports unlocked PDFs up to **50 MB** and **1,000 pages** from Files or the iPadOS Share sheet.
