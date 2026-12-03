@@ -7,9 +7,15 @@ Sign into the **same InkDraft sign-in method** (Apple, Google, or email) and acc
 ## 1. Start on your iPad
 
 1. [Get InkDraft from the App Store](https://apps.apple.com/us/app/inkdraft/id6814674280) (available in 147 countries; requires iPadOS 18 or later).
-2. Open the app, sign in, and activate or restore InkDraft Cloud in **Account & connections** ($11.99/year in the US after a one-week trial; local notebook is free).
+2. Sign in and open **Account & connections**. The local notebook is free. Sync and assistant reads use InkDraft Cloud ($11.99/year in the U.S.; a one-week trial for eligible new subscribers).
 3. Open or create a document, write with Apple Pencil or import a PDF, and wait for **Synced**. Only the currently open document is shared.
 4. Choose the ChatGPT or Claude listing below, or review the separate developer setup recipes. Each connection is independent.
+
+### Already subscribed but Cloud looks inactive?
+
+1. On the iPad, check **Account & connections** for your InkDraft account and sign-in method. Use that same method and account when connecting ChatGPT or Claude. Switching between Apple, Google, and email can open a different InkDraft account even if the email address looks the same.
+2. Separately, check that the iPad uses the [same Apple Account that made the App Store purchase](https://support.apple.com/en-us/108096). That is the App Store billing account; it does not have to be the method you use to sign in to InkDraft.
+3. If you have an existing Apple subscription and Cloud still looks inactive on the intended InkDraft account, use **Restore Purchases** in InkDraft instead of starting another subscription. Check Cloud status again, then wait for **Synced** before asking the assistant to read. If restore still fails, see [InkDraft support](https://inkdraft.org/support).
 
 ## 2. ChatGPT
 
