@@ -4,6 +4,8 @@
 
 [**Download InkDraft for iPad from the App Store**](https://apps.apple.com/us/app/inkdraft/id6814674280). Open InkDraft, sign in, and activate or restore InkDraft Cloud. Open a document and wait for **Synced**. Back in ChatGPT or Claude, connect using the same InkDraft account and sign-in method, enable InkDraft in the chat, and ask: *Read my entire InkDraft document.*
 
+On a computer? Open this guide on your iPad to install the app and sync a document. You can then return to ChatGPT or Claude on your computer for the chat. Without the iPad app and a synced document, the connector has nothing to read.
+
 Canonical page: [Connect InkDraft](https://inkdraft.org/connect). This guide also includes separate developer recipes for Claude Code and Codex CLI, plus an unverified legacy Gemini CLI recipe.
 
 Sign into the **same InkDraft sign-in method** (Apple, Google, or email) and account on your iPad and when connecting your assistant. Your ChatGPT or Claude account can use a different email. Apple, Google and email sign-ins create separate InkDraft accounts even when they share an email address.
@@ -24,7 +26,7 @@ Sign into the **same InkDraft sign-in method** (Apple, Google, or email) and acc
 ## 2. ChatGPT
 
 1. Open the [InkDraft ChatGPT listing](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457).
-2. Install InkDraft and connect your account when prompted.
+2. Choose **Install plugin** in ChatGPT. This adds the connector in ChatGPT, not the iPad app.
 3. Sign in with the same InkDraft method and account as your iPad and allow `paper.read`.
 4. Start a new chat and ask: *Read my entire InkDraft document.*
 
