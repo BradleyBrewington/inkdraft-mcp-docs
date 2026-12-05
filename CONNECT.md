@@ -90,5 +90,5 @@ With a non-sensitive document open on your iPad, wait for **Synced**. Ask the co
 
 ## Troubleshooting
 
-- If the assistant sees an empty or outdated document, ask it to call `get_profile` and compare `signInMethod` and `lastSyncedAt` with **Account & connections** on your iPad.
+- If the assistant sees an empty or outdated document, ask it to check its InkDraft profile. On iPad, check your account and sign-in method in **Account & connections**, then open **Document → Sync** to confirm the correct document shows **Synced**. If the account matches but the page still looks stale, ask for a full read in the same chat. Don’t post your account identifier or paper content to troubleshoot a connection.
 - An unauthenticated request to `/mcp` returns HTTP 401 with a `WWW-Authenticate` challenge; that is expected.
