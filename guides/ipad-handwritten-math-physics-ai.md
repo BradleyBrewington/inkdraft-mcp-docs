@@ -28,6 +28,8 @@ Canonical pages: https://inkdraft.org/ipad-handwritten-math-physics-chatgpt-clau
 
 The free [Find the First Error worksheet](https://inkdraft.org/calculus-first-error) has eight calculus examples and a separate [instructor key](https://inkdraft.org/calculus-first-error-key). Mark the first invalid line before looking at the key. Some examples are already correct, and one deliberately needs clarification. No app, account, or AI is required.
 
+**10-minute classroom version:** Give students examples 2, 5, 7, and 8 without the key. Allow four minutes to mark each decision and underline the evidence, three minutes to compare in pairs, and three minutes to discuss one disagreement. In the discussion, ask students to distinguish a wrong differentiation rule from an algebra slip. Score each example out of three: one point for the decision, one for evidence, and one for the corrected derivative (or for checking the existing result). On the unclear example, give the last point for both conditional derivatives; a confident guess does not count. Use the [text worksheet](https://inkdraft.org/calculus-first-error) or the [two-page print version](https://inkdraft.org/resources/r008-v1/calculus-first-error-worksheet.pdf). Share the separate key after the independent attempt. This is a suggested activity, not a measured learning result.
+
 The setup and screen-sharing notes above were checked against published documentation on December 3, 2026; no side-by-side device test was run.
 
 *Trademarks: Goodnotes, CollaNote, Apple, Math Notes, iPad, Apple Pencil, MyScript, Nebo, Mathpix, Snip, ChatGPT, Claude and Gemini are trademarks of their respective owners. InkDraft is independent and not affiliated with them.*
