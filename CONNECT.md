@@ -90,5 +90,7 @@ With a non-sensitive document open on your iPad, wait for **Synced**. Ask the co
 
 ## Troubleshooting
 
+**Connected, but there’s nothing to read yet?** Adding the connector doesn’t send a document. Start in the [InkDraft iPad app](https://apps.apple.com/us/app/inkdraft/id6814674280). In **Account & connections**, activate InkDraft Cloud or restore your existing purchase. Open a document and check **Document → Sync** for **Synced**. Back in the chat, use the same InkDraft sign-in method and account and ask: *Read my entire InkDraft document.* There’s no need to add the connector again if it’s already connected to the right account.
+
 - If the assistant sees an empty or outdated document, ask it to check its InkDraft profile. On iPad, check your account and sign-in method in **Account & connections**, then open **Document → Sync** to confirm the correct document shows **Synced**. If the account matches but the page still looks stale, ask for a full read in the same chat. Don’t post your account identifier or paper content to troubleshoot a connection.
 - An unauthenticated request to `/mcp` returns HTTP 401 with a `WWW-Authenticate` challenge; that is expected.
