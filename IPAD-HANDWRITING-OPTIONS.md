@@ -28,6 +28,10 @@ Before moving a real notebook, try one throwaway diagram: ask which way an arrow
 
 [Derive’s AI disclosure](https://www.derivenotes.com/ai) documents an optional connection that lets Claude on the web or in Claude Desktop search and read Derive notes. This is separate from Derive’s built-in math tutor. The disclosure does not specify whether Claude gets original full-page images or can fetch just a page you revised. InkDraft’s [document tools](https://inkdraft.org/mcp-reference) document those two operations for the one open, synced document in its ChatGPT and Claude setup. This is a documentation comparison, not a side-by-side test.
 
+### If you need editable LaTeX from a handwritten equation
+
+[WriteTex](https://apps.apple.com/us/app/writetex-math-ocr-latex/id6747911928) is an iPad option for turning an Apple Pencil drawing into editable LaTeX, Markdown, or TikZ. Its [iPad guide](https://www.writetex.com/docs/ios) says to draw the equation, tap the AI button, and edit or copy the result. Optional provider API keys configure that conversion inside WriteTex; they do not attach the canvas to an existing ChatGPT or Claude chat. Choose conversion when you need typeset output. Keep the original image when layout, arrows, or crossed-out steps matter, or when you want a chat to compare a page after you revise it. Documentation checked December 4, 2026; recognition accuracy was not tested.
+
 ### If you want the assistant to write into your notebook
 
 [Wren](https://www.wrenapp.ai/) can read the page in its own iPad app and add editable ink. Its [external connector](https://www.wrenapp.ai/docs/mcp) serves a different job: ChatGPT can send a worked example or diagram into Wren as editable ink, and Wren also documents setup as a custom connector in Claude. The published [tool reference](https://www.wrenapp.ai/docs/mcp/tools) lists note titles and page lists, not the handwriting on those pages. Consider Wren if you want AI output in the notebook; the documented connector is not a way to send your revised ink back to the chat for inspection. Documentation checked December 1, 2026; not tested on a device.
