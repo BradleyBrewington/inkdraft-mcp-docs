@@ -17,6 +17,10 @@ Canonical pages: https://inkdraft.org/ipad-handwritten-math-physics-chatgpt-clau
 | **[ChatGPT / Gemini screen sharing](https://inkdraft.org/chatgpt-screen-sharing-ipad)** | ChatGPT mobile voice or a separate Gemini Live session | Visible screen area at screen resolution | Live while broadcast runs | [OpenAI says](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt) Advanced stops being a separate voice choice December 11, 2026, but continues powering screen sharing until GPT-Live supports it. [Gemini activity can retain shared screen frames](https://support.google.com/gemini/answer/13278892); that does not keep your notebook connected after the session. |
 | **[Split View screenshots](https://inkdraft.org/screenshot-or-inkdraft)** | Yes (any AI app) | Yes | Take and upload a new screenshot each time | Tedious over multi-step derivations; best for one-off questions |
 
+### Automatic feedback while writing vs. asking for a review
+
+[Owla](https://www.owla.study/) is a browser-based workspace for handwritten problem sets. Its developer says it checks after pauses and starts with a short hint when it flags a step. On iPad, use Safari and Apple Pencil; start on a blank page or write on an imported PDF. Its [privacy notice](https://www.owla.study/privacy) explains that automatic checks send handwriting images to AI providers. Choose that workflow if you want feedback as you write. Choose InkDraft if you want to decide when your existing ChatGPT or Claude chat reads the original page from your open, synced notebook. This compares documented workflows, not recognition accuracy or learning outcomes. Checked December 5, 2026.
+
 ## Example calculus & physics prompt loop
 
 1. Write the problem, diagram, and numbered steps in InkDraft on iPad; wait for **Synced**.
