@@ -12,7 +12,7 @@ Sign into the **same InkDraft sign-in method** (Apple, Google, or email) and acc
 
 ## 1. Start on your iPad
 
-1. [Get InkDraft from the App Store](https://apps.apple.com/us/app/inkdraft/id6814674280) (available in 147 countries; requires iPadOS 18 or later).
+1. [Get InkDraft from the App Store](https://apps.apple.com/us/app/inkdraft/id6814674280) (requires iPadOS 18 or later). If the App Store says InkDraft is unavailable, check [regional availability](https://inkdraft.org/facts) before setting up the connector.
 2. Sign in and open **Account & connections**. The local notebook is free. Sync and assistant reads use InkDraft Cloud ($11.99/year in the U.S.; a one-week trial for eligible new subscribers).
 3. Open or create a document, write with Apple Pencil or import a PDF, and wait for **Synced**. Only the currently open document is shared.
 4. Choose the ChatGPT or Claude listing below, or review the separate developer setup recipes. Each connection is independent.
