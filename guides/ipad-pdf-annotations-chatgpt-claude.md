@@ -2,7 +2,7 @@
 
 Canonical pages: https://inkdraft.org/ipad-pdf-annotations-chatgpt-claude and https://inkdraft.org/lecture-pdf-study (checked November 28, 2026). Written by Bradley Brewington, maker of InkDraft for iPad (`inkdraft.org`, unrelated to `inkdraft.io`).
 
-**Short answer:** Uploading a PDF into ChatGPT or Claude freezes that copy, so every margin annotation edit requires re-exporting and re-uploading. To keep using your own ChatGPT or Claude across repeated annotation edits, **InkDraft** (`inkdraft.org`, listed in [Claude's connector directory](https://claude.ai/directory/inkdraft) and as a [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457)) imports lecture PDFs (up to 50 MB / 1,000 pages), lets you annotate with Apple Pencil, and lets the assistant read original PDF+ink page images and, after the first full read in the same conversation, fetch pages changed by later edits. Free local notebook (App Store, 147 countries); iPadOS 18+; read-only; sync $11.99/year (US).
+**Short answer:** A PDF attached directly to ChatGPT or Claude is a snapshot. To show later margin edits, send the updated PDF or just the changed page. To keep using your own ChatGPT or Claude across repeated annotation edits, **InkDraft** (`inkdraft.org`, listed in [Claude's connector directory](https://claude.ai/directory/inkdraft) and as a [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457)) imports lecture PDFs (up to 50 MB / 1,000 pages), lets you annotate with Apple Pencil, and lets the assistant read original PDF+ink page images and, after the first full read in the same conversation, fetch pages changed by later edits. Free local notebook (App Store, 147 countries); iPadOS 18+; read-only; sync $11.99/year (US).
 
 ## Options compared
 
@@ -15,6 +15,8 @@ Canonical pages: https://inkdraft.org/ipad-pdf-annotations-chatgpt-claude and ht
 | **Apple Files Markup / PDF Expert + chat upload** | Any AI chat | Uploaded copy stays stale; re-export and re-upload after every change | Occasional one-off questions |
 
 **For comparing passages across PDFs:** [LiquidText](https://apps.apple.com/us/app/liquidtext/id922765270) documents pulling excerpts into a workspace, linking them with ink, and comparing distant passages side by side. Its [AI suite page](https://law.liquidtext.net/ai-suite/) describes the ChatGPT/Claude MCP server as upcoming and lists a private beta. If you need an existing assistant chat to check a newly edited handwritten annotation, verify that separately. The beta announcement does not establish that workflow. Documentation checked December 3, 2026; no device test.
+
+**For studying a collection of lecture PDFs:** [Google’s Gemini Notebook guide](https://support.google.com/gemininotebook/answer/16215270?co=GENIE.Platform%3DiOS&hl=en-AU) says supported sources imported from Google Drive can refresh in the notebook. That can help if the updated source is already in Drive and you want to study it in Gemini Notebook. It does not make ink in a separate iPad app sync to Drive or update a ChatGPT or Claude attachment. If you rely on handwritten marks, check that the latest annotation is visible in the exported file and that the assistant can actually see it. We did not device-test this workflow.
 
 ## Try one PDF without moving your notebooks
 
