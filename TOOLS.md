@@ -18,13 +18,11 @@ inventory not verified by this directory."
 |---|---|---|
 | `get_profile` | `{}` | Connected account identifier, display name, `signInMethod`, `lastSyncedAt`, `syncedDocument`, and `cloudAccess` status |
 | `get_document` | `{}` | Current metadata, revision, `syncedAt`, and ordered page IDs; no images |
-| `get_full_document` | `{cursor?}` | Up to four original page images per response; follow `nextCursor` until `complete: true` |
+| `get_full_document` | `{cursor?}` | Up to four rendered page images per response; follow `nextCursor` until `complete: true` |
 | `get_pages` | `{documentId, revision, pageIds}` | One to four pages at the exact current revision; follow `remainingPageIds` |
 | `get_document_changes` | `{documentId, sinceRevision, cursor?}` | Changed page images, `removedPageIds`, title and `pageOrder` since a complete read |
 
-Images arrive as MCP `content` blocks with `type: "image"` and `mimeType: "image/png"`,
-in the same order as the page metadata. There is no OCR transcript. Native editable
-ink is not returned.
+Rendered pages arrive as MCP `content` blocks with `type: "image"`, in the same order as the page metadata. Clients should accept `image/png` and `image/jpeg`. A large rendered PNG may be sent as a compressed JPEG at the same pixel dimensions. InkDraft retains the source PNG and editable ink for iPad recovery; the connector does not return editable ink or an OCR transcript.
 
 Scope is the entire current synced document. It is not local folders, inactive
 documents, Trash, or historical server versions. Opening another document on iPad
