@@ -35,6 +35,12 @@ This repository contains public documentation, not the server implementation or 
 - [Annotate lecture PDFs on iPad and discuss edits without re-exporting](guides/ipad-pdf-annotations-chatgpt-claude.md) — InkDraft vs. Goodnotes AI, Notability, MarginNote, and Apple Files/PDF Expert
 - [Screenshots, screen sharing, Visual Intelligence, or a connector](IPAD-HANDWRITING-OPTIONS.md) — including [ChatGPT’s December 11 voice picker change](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt), continued screen sharing during the transition, and Gemini Live
 
+## Student Workflows, Open Benchmark & Localized Guides
+
+- **Student AI Study Loop (Skills + Anki/Obsidian CLI):** https://github.com/BradleyBrewington/student-ai-study-loop — hint-first Socratic handwriting tutor skill and zero-dependency Markdown/Anki TSV exporter
+- **Handwritten STEM Study-Loop Benchmark:** https://github.com/BradleyBrewington/handwritten-stem-study-benchmark · [Hugging Face Dataset](https://huggingface.co/datasets/Bradley-Brewington/handwritten-stem-study-loop-benchmark)
+- **Localized student guides:** [日本語 (JA)](guides/ipad-handwriting-ai-ja.md) · [Español (ES)](guides/ipad-handwriting-ai-es.md) · [Deutsch (DE)](guides/ipad-handwriting-ai-de.md) · [한국어 (KO)](guides/ipad-handwriting-ai-ko.md)
+
 ## Side-by-side: iPad handwriting MCP & AI options (checked November 28, 2026)
 
 | Option | Runs on | What Claude / ChatGPT gets | Best fit |
