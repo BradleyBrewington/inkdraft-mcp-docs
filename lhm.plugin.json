@@ -1,9 +1,9 @@
 {
   "identifier": "inkdraft-ipad-handwriting",
   "name": "InkDraft — iPad Handwriting Notes for Claude & ChatGPT",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "category": "productivity",
-  "description": "InkDraft is an Apple Pencil notebook for iPad (inkdraft.org, unrelated to inkdraft.io). Its hosted, read-only MCP server lets authorized compatible assistants read original PNG images of the currently open, synced document and request changed pages after edits. Published setup covers ChatGPT and Claude.",
+  "description": "InkDraft is an Apple Pencil notebook for iPad (inkdraft.org, unrelated to inkdraft.io). Its hosted, read-only MCP server lets authorized compatible assistants read rendered page images—handwritten notes, math equations, engineering diagrams, sketches, and PDF annotations—from the currently open, synced document and request changed pages after edits. Published setup covers ChatGPT and Claude.",
   "author": "Bradley Brewington",
   "authorUrl": "https://inkdraft.org",
   "homepage": "https://inkdraft.org/mcp-reference",
@@ -28,15 +28,15 @@
   "tools": [
     {
       "name": "get_profile",
-      "title": "Identify connected account",
-      "description": "Identify the InkDraft account linked to this connection, including signInMethod, lastSyncedAt, syncedDocument, and cloudAccess status.",
+      "title": "Identify connected InkDraft account",
+      "description": "Identify the connected InkDraft account, sign-in method, Cloud access state, and currently synced iPad notebook title and timestamp.",
       "inputSchema": {
         "type": "object",
         "properties": {},
         "additionalProperties": false
       },
       "annotations": {
-        "title": "Identify connected account",
+        "title": "Identify connected InkDraft account",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -45,15 +45,15 @@
     },
     {
       "name": "get_document",
-      "title": "Current document metadata",
-      "description": "Read metadata and all ordered page IDs for the one automatically synced iPad document, including unchanged pages. No images are returned. Use get_full_document to read the entire document, or get_pages for selected pages.",
+      "title": "Current iPad notebook metadata",
+      "description": "Read metadata, title, sync timestamp, and ALL ordered page IDs for the one iPad notebook document currently open and synced in InkDraft (handwritten notes, math equations, diagrams, sketches, or annotated PDFs), including unchanged pages. No page images are returned.",
       "inputSchema": {
         "type": "object",
         "properties": {},
         "additionalProperties": false
       },
       "annotations": {
-        "title": "Current document metadata",
+        "title": "Current iPad notebook metadata",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -62,8 +62,8 @@
     },
     {
       "name": "get_full_document",
-      "title": "Read the entire document",
-      "description": "Read every page of the current synced iPad document in order as original full-resolution PNG images, including pages that were not recently edited. Call with no arguments to start, then call with each returned nextCursor until complete=true and nextCursor=null.",
+      "title": "Read entire handwritten iPad document",
+      "description": "Read EVERY page image of the current synced iPad document in order, including handwritten notes, math derivations, equations, system or circuit diagrams, Apple Pencil sketches, and PDF annotations, even on pages that were not recently edited.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -76,7 +76,7 @@
         "additionalProperties": false
       },
       "annotations": {
-        "title": "Read the entire document",
+        "title": "Read entire handwritten iPad document",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -85,8 +85,8 @@
     },
     {
       "name": "get_pages",
-      "title": "Read document pages",
-      "description": "Read up to four original current page images (image/png) at an exact document revision. Follow remainingPageIds; retry from get_document on revision_conflict.",
+      "title": "Read selected handwritten iPad pages",
+      "description": "Read up to four current full-resolution iPad page images—handwriting, equations, diagrams, sketches, or PDF annotations—at an exact document revision.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -116,7 +116,7 @@
         "additionalProperties": false
       },
       "annotations": {
-        "title": "Read document pages",
+        "title": "Read selected handwritten iPad pages",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -125,8 +125,8 @@
     },
     {
       "name": "get_document_changes",
-      "title": "Read changed pages only",
-      "description": "Incremental update only after your conversation has already read the full document. Returns original PNG images solely for added or modified pages, plus deleted page IDs, title, and pageOrder. Follow nextCursor to completion before advancing your baseline.",
+      "title": "Read revised handwritten iPad pages",
+      "description": "Incremental update ONLY after your conversation has already read the full iPad document—for example, after the user revises handwritten steps, corrects an equation or diagram, or adds PDF annotations and asks to recheck.",
       "inputSchema": {
         "type": "object",
         "properties": {
@@ -150,7 +150,7 @@
         "additionalProperties": false
       },
       "annotations": {
-        "title": "Read changed pages only",
+        "title": "Read revised handwritten iPad pages",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,

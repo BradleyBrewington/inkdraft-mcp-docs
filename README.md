@@ -13,7 +13,8 @@
 - **Website:** [InkDraft for iPad](https://inkdraft.org/) · [plain-text product and connector reference](https://inkdraft.org/llms-full.txt)
 - **Documentation site (GitHub Pages):** https://bradleybrewington.github.io/inkdraft-mcp-docs/
 - **App Store (147 countries):** https://apps.apple.com/us/app/inkdraft/id6814674280
-- **Claude connector directory:** https://claude.ai/directory/inkdraft
+- **Claude connector directory:** https://claude.ai/directory/inkdraft (`https://claude.ai/directory/connectors/inkdraft`)
+- **Claude plugin bundle & marketplace:** https://github.com/BradleyBrewington/inkdraft-claude-plugin (`/plugin install inkdraft --marketplace BradleyBrewington/inkdraft-claude-plugin`)
 - **ChatGPT app listing:** https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457
 - **Official MCP Registry:** `org.inkdraft/inkdraft`
 - **Glama connector:** https://glama.ai/mcp/connectors/org.inkdraft/inkdraft
@@ -74,7 +75,7 @@ This repository contains public documentation, not the server implementation or 
 
 ## Quick Setup
 
-- **Claude & Claude Code:** Connect at https://claude.ai/directory/inkdraft (or `claude mcp add --transport http inkdraft https://inkdraft-accounts-565660877538.us-central1.run.app/mcp`).
+- **Claude, Cowork & Claude Code:** Connect the remote MCP connector at https://claude.ai/directory/inkdraft (`claude mcp add --transport http inkdraft https://inkdraft-accounts-565660877538.us-central1.run.app/mcp`), or install the paired **InkDraft Claude Plugin** (connector + Socratic STEM & diagram-review skills) via `/plugin install inkdraft --marketplace BradleyBrewington/inkdraft-claude-plugin` (or **Customize → Plugins → Add → Add marketplace → `BradleyBrewington/inkdraft-claude-plugin`**).
 - **ChatGPT:** Install at https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457.
 - **Codex CLI:** `codex mcp add inkdraft --url https://inkdraft-accounts-565660877538.us-central1.run.app/mcp --oauth-client-id https://inkdraft.org/oauth/codex-client.json` then `codex mcp login inkdraft --scopes paper.read,offline_access`.
 - **Gemini CLI:** Configure `~/.gemini/settings.json` with `clientId: "https://inkdraft.org/oauth/gemini-cli-client.json"` and run `/mcp auth inkdraft`. This recipe assumes you already have supported Gemini CLI model access. Gemini CLI model access and InkDraft MCP authorization are separate; this is not a verified end-to-end integration. [Google lists which Gemini CLI access paths remain available](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/).

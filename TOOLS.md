@@ -14,13 +14,13 @@ inventory not verified by this directory."
 
 ## The five tools
 
-| Tool | Arguments | Returns |
-|---|---|---|
-| `get_profile` | `{}` | Connected account identifier, display name, `signInMethod`, `lastSyncedAt`, `syncedDocument`, and `cloudAccess` status |
-| `get_document` | `{}` | Current metadata, revision, `syncedAt`, and ordered page IDs; no images |
-| `get_full_document` | `{cursor?}` | Up to four rendered page images per response; follow `nextCursor` until `complete: true` |
-| `get_pages` | `{documentId, revision, pageIds}` | One to four pages at the exact current revision; follow `remainingPageIds` |
-| `get_document_changes` | `{documentId, sinceRevision, cursor?}` | Changed page images, `removedPageIds`, title and `pageOrder` since a complete read |
+| Tool | Title | Arguments | Returns |
+|---|---|---|---|
+| `get_profile` | Identify connected InkDraft account | `{}` | Connected account identifier, display name, `signInMethod`, `lastSyncedAt`, `syncedDocument`, and `cloudAccess` status |
+| `get_document` | Current iPad notebook metadata | `{}` | Current metadata, title, revision, `syncedAt`, and ordered page IDs for the open synced iPad notebook; no images |
+| `get_full_document` | Read entire handwritten iPad document | `{cursor?}` | Up to four full-resolution iPad page images per response (handwritten notes, equations, diagrams, sketches, PDF annotations); follow `nextCursor` until `complete: true` |
+| `get_pages` | Read selected handwritten iPad pages | `{documentId, revision, pageIds}` | One to four iPad page images at the exact current revision; follow `remainingPageIds` |
+| `get_document_changes` | Read revised handwritten iPad pages | `{documentId, sinceRevision, cursor?}` | Changed page images, `removedPageIds`, title and `pageOrder` after the user revises handwriting or annotations since a complete read |
 
 Rendered pages arrive as MCP `content` blocks with `type: "image"`, in the same order as the page metadata. Clients should accept `image/png` and `image/jpeg`. A large rendered PNG may be sent as a compressed JPEG at the same pixel dimensions. InkDraft retains the source PNG and editable ink for iPad recovery; the connector does not return editable ink or an OCR transcript.
 
