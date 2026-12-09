@@ -35,8 +35,12 @@ This repository contains public documentation, not the server implementation or 
 - [Annotate lecture PDFs on iPad and discuss edits without re-exporting](guides/ipad-pdf-annotations-chatgpt-claude.md) — InkDraft vs. Goodnotes AI, Notability, MarginNote, and Apple Files/PDF Expert
 - [Screenshots, screen sharing, Visual Intelligence, or a connector](IPAD-HANDWRITING-OPTIONS.md) — including [ChatGPT’s December 11 voice picker change](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt), continued screen sharing during the transition, and Gemini Live
 
-## Student Workflows, Open Benchmark & Localized Guides
+## Student Workflows, Exam Prep, Tutoring Triage, Accessibility & Open Benchmark
 
+- **[FE/PE Engineering, Actuarial (Exam P/FM) & MCAT iPad Study Workflow](guides/fe-pe-actuarial-mcat-ipad-study-workflow.md)** — anti-spoiler reference-handbook checking, changed-page MCP rechecks, and Anki error-log export
+- **[5-Minute Pre-Tutor Queue Triage for University Math & STEM Learning Centers](guides/university-math-learning-center-ipad-triage.md)** — academic-integrity-safe first-line self-check while drop-in students wait for a peer tutor
+- **[iPad Handwriting to Clean LaTeX for Dysgraphia & Motor Accommodations in STEM](guides/dysgraphia-stem-ipad-handwriting-to-latex.md)** — Assistive Technology task-fit guide for zoomed Apple Pencil derivations and ambiguity-flagged LaTeX conversion
+- **[Live 20-Minute Derivation Teardown & Interactive Two-Read Challenge](guides/live-derivation-teardown-clinic.md)** · **[Launch Self-Serve Two-Read Challenge](two-read-challenge/)** — client-side iPad freshness self-check and small-group live problem clinics
 - **Student AI Study Loop (Skills + Anki/Obsidian CLI):** https://github.com/BradleyBrewington/student-ai-study-loop — hint-first Socratic handwriting tutor skill and zero-dependency Markdown/Anki TSV exporter
 - **Handwritten STEM Study-Loop Benchmark:** https://github.com/BradleyBrewington/handwritten-stem-study-benchmark · [Hugging Face Dataset](https://huggingface.co/datasets/Bradley-Brewington/handwritten-stem-study-loop-benchmark)
 - **Localized student guides:** [日本語 (JA)](guides/ipad-handwriting-ai-ja.md) · [Español (ES)](guides/ipad-handwriting-ai-es.md) · [Deutsch (DE)](guides/ipad-handwriting-ai-de.md) · [한국어 (KO)](guides/ipad-handwriting-ai-ko.md)
