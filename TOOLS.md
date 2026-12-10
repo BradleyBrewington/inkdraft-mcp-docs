@@ -2,6 +2,8 @@
 
 Canonical page: https://inkdraft.org/mcp-reference (checked November 28, 2026)
 
+[Download InkDraft for iPad from the App Store](https://apps.apple.com/us/app/inkdraft/id6814674280), then use the [InkDraft setup guide](https://inkdraft.org/connect). The connector reads the currently synced document; adding the connector alone does not install or pair the iPad app.
+
 InkDraft for iPad (`inkdraft.org`, Official MCP Registry `org.inkdraft/inkdraft`, unrelated to `inkdraft.io`) exposes a remote, read-only MCP interface for one account's current synced
 iPad document. All calls, including initialization and tool listing, require OAuth
 authorization with the `paper.read` scope. Document tools also require an active
@@ -18,9 +20,9 @@ inventory not verified by this directory."
 |---|---|---|---|
 | `get_profile` | Identify connected InkDraft account | `{}` | Connected account identifier, display name, `signInMethod`, `lastSyncedAt`, `syncedDocument`, and `cloudAccess` status |
 | `get_document` | Current iPad notebook metadata | `{}` | Current metadata, title, revision, `syncedAt`, and ordered page IDs for the open synced iPad notebook; no images |
-| `get_full_document` | Read entire handwritten iPad document | `{cursor?}` | Up to four full-resolution iPad page images per response (handwritten notes, equations, diagrams, sketches, PDF annotations); follow `nextCursor` until `complete: true` |
+| `get_full_document` | Read entire handwritten iPad document | `{cursor?}` | Up to four rendered iPad page images per response (PNG or same-dimension JPEG); follow `nextCursor` until `complete: true` |
 | `get_pages` | Read selected handwritten iPad pages | `{documentId, revision, pageIds}` | One to four iPad page images at the exact current revision; follow `remainingPageIds` |
-| `get_document_changes` | Read revised handwritten iPad pages | `{documentId, sinceRevision, cursor?}` | Changed page images, `removedPageIds`, title and `pageOrder` after the user revises handwriting or annotations since a complete read |
+| `get_document_changes` | Read revised handwritten iPad pages | `{documentId, sinceRevision, cursor?}` | Changed page images, `removedPageIds`, title and `pageOrder` after the user edits and syncs, using a complete read from the same conversation as the baseline |
 
 Rendered pages arrive as MCP `content` blocks with `type: "image"`, in the same order as the page metadata. Clients should accept `image/png` and `image/jpeg`. A large rendered PNG may be sent as a compressed JPEG at the same pixel dimensions. InkDraft retains the source PNG and editable ink for iPad recovery; the connector does not return editable ink or an OCR transcript.
 

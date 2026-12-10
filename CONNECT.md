@@ -86,7 +86,7 @@ This legacy recipe assumes [supported Gemini CLI model access](https://developer
 
 - **Endpoint (Streamable HTTP):** `https://inkdraft-accounts-565660877538.us-central1.run.app/mcp`
 - **Auth:** OAuth 2.1 with RFC 9728 protected-resource metadata discovery, PKCE S256, scopes `paper.read` (and `offline_access` where supported). Leave bearer token and custom header fields empty.
-- **Requirement:** The client must pass MCP `type: "image"` (`image/png`) content blocks to a vision-capable model.
+- **Requirement:** The client must pass MCP `type: "image"` blocks with `image/png` or `image/jpeg` to a vision-capable model. Some large pages arrive as same-dimension JPEGs.
 
 ## Check that a new edit is visible
 
