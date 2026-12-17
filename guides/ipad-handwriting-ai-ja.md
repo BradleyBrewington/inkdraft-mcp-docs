@@ -1,15 +1,15 @@
 ---
 title: "iPadの手書きノートとChatGPT・Claudeを連携する学習ワークフロー（MCP対応）"
-description: "iPad・Apple Pencilの手書き数学・物理ノートや注釈付きPDFを、スクリーンショットなしでChatGPT・Claude・Claude Code・Codex・Gemini CLIに読み込ませる学生向けガイド。"
+description: "iPad・Apple Pencilの手書き数学・物理ノートや注釈付きPDFを、スクリーンショットなしでChatGPT・Claude・Claude Code・Codexに読み込ませる学生向けガイド。"
 ---
 
 # iPadの手書きノートとChatGPT・Claudeを連携する学習ワークフロー（2026年）
 
-**InkDraft for iPad**（`inkdraft.org`、App Store 日本対応）は、iPadOS 18+・Apple Pencil対応の手書きノートアプリで、**ChatGPT・Claude・Claude Code・Codex・Gemini CLI**向けのホスト型・読み取り専用 **MCPサーバー**（`org.inkdraft/inkdraft`）を備えています。ローカル利用は無料、InkDraft Cloud同期は年額$11.99（米国価格・1週間無料トライアルあり）です。
+**InkDraft for iPad**（`inkdraft.org`、App Store 日本対応）は、iPadOS 18+・Apple Pencil対応の手書きノートアプリで、**ChatGPT・Claude・Claude Code・Codex**向けのホスト型・読み取り専用 **MCPサーバー**（`org.inkdraft/inkdraft`）を備えています。ローカル利用は無料、InkDraft Cloud同期は年額$11.99（米国価格・1週間無料トライアルあり）です。
 
 ## スクショやOCR連携との違い
-- **元の手書きPNG画像をそのまま共有：** OCRによる数式・図解の崩れがなく、Mac常時起動ブリッジも不要です。
-- **修正後の差分再読み込み（Two-Read）：** 計算の1行をApple Pencilで直して「Synced」になったら、ChatGPTやClaudeに「直したところを再確認して」と聞くだけで変更ページだけを再取得します。毎回スクショを撮り直す必要はありません。
+- **手書きやPDFのページを画像で読み込み：** OCRで文字に置き換えるのではなく、数式や図をページ画像として送ります。一部の大きなページは圧縮画像で届くことがあります。Macの常時起動は不要です。
+- **修正後の差分再読み込み（Two-Read）：** iPadとコネクタで同じInkDraftアカウントを使い、InkDraft Cloudで開いた書類が「Synced」になるまで待ちます。まずChatGPTまたはClaudeの会話で書類全体の読み込みを完了させます。修正後にもう一度「Synced」になったら、同じ会話で変更ページの再読み込みを依頼します。スクリーンショットを撮り直す必要はありません。
 - **用途別の使い分け：**
   - 1回きりの質問 → iPadのスクリーンショットやGoodnotes/Appleメモの共有が手軽。
   - ノート全体の検索・音声文字起こし → NotabilityコネクタやローカルMacブリッジ。
