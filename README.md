@@ -12,7 +12,7 @@
 
 - **Website:** [InkDraft for iPad](https://inkdraft.org/) · [plain-text product and connector reference](https://inkdraft.org/llms-full.txt)
 - **Documentation site (GitHub Pages):** https://bradleybrewington.github.io/inkdraft-mcp-docs/
-- **App Store (147 countries):** https://apps.apple.com/us/app/inkdraft/id6814674280
+- **App Store (U.S.):** https://apps.apple.com/us/app/inkdraft/id6814674280. Availability depends on your Apple Account region; see the localized guides below for verified store links.
 - **Claude connector directory:** https://claude.ai/directory/inkdraft (`https://claude.ai/directory/connectors/inkdraft`)
 - **Claude plugin bundle & marketplace:** https://github.com/BradleyBrewington/inkdraft-claude-plugin (`/plugin install inkdraft --marketplace BradleyBrewington/inkdraft-claude-plugin`)
 - **ChatGPT app listing:** https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457
