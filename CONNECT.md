@@ -90,7 +90,13 @@ This legacy recipe assumes [supported Gemini CLI model access](https://developer
 
 ## Check that a new edit is visible
 
-With a non-sensitive document open on your iPad, wait for **Synced**. Ask the connected chat to finish a full read of the document, including all page batches, before you make an edit. Change one page, wait for **Synced** again, and ask the same chat to check the changed page. Don’t include the new answer in the prompt. Verify that the response describes the new ink; a connection or revision number alone does not show that.
+Try this on a practice page rather than on private notes:
+
+1. Write a short label and draw an arrow on the iPad. Wait for **Synced**.
+2. In a chat with InkDraft enabled, ask: *Read my entire InkDraft document. What does my handwritten label say, and which way does the arrow point?* Check that it reads both marks correctly before continuing.
+3. Change the label and reverse the arrow on the iPad. Wait for **Synced** again, then ask in the **same chat**: *Check the page I just edited. What does the label say now, and which way does the arrow point?* Keep the new marks out of the prompt and don’t upload a screenshot.
+
+The new label and arrow direction are the check. A connected badge or revision number alone doesn’t show that the assistant read the new ink. You can write the practice page for free; syncing it for a connected assistant requires InkDraft Cloud.
 
 ## Troubleshooting
 
