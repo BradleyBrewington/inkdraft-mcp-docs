@@ -34,6 +34,7 @@ This repository contains public documentation, not the server implementation or 
 - [Handwritten calculus & physics on iPad with ChatGPT or Claude](guides/ipad-handwritten-math-physics-ai.md) — InkDraft vs. Goodnotes Math Assist/AI, Apple Math Notes, CollaNote, MyScript Math/Nebo, Mathpix Snip, and Split View screenshots
 - [CollaNote AI & MyScript Notes (Nebo) vs your own ChatGPT or Claude](guides/collanote-nebo-math-notes-vs-chatgpt-claude.md) — embedded AI sidebars and LaTeX copy-paste vs direct MCP page reads
 - [Annotate lecture PDFs on iPad and discuss edits without re-exporting](guides/ipad-pdf-annotations-chatgpt-claude.md) — InkDraft vs. Goodnotes AI, Notability, MarginNote, and Apple Files/PDF Expert
+- **Español (México):** [Anota un PDF de clase en el iPad y revisa tus cambios con ChatGPT o Claude](https://inkdraft.org/anotar-pdf-clase-ipad) · [InkDraft en el App Store de México](https://apps.apple.com/mx/app/inkdraft/id6814674280)
 - [Screenshots, screen sharing, Visual Intelligence, or a connector](IPAD-HANDWRITING-OPTIONS.md) — including [ChatGPT’s December 11 voice picker change](https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt), continued screen sharing during the transition, and Gemini Live
 
 ## Student Workflows, Exam Prep, Tutoring Triage, Accessibility & Open Benchmark
