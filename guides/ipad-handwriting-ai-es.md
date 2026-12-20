@@ -10,6 +10,8 @@ description: "Guía para estudiantes universitarios: cómo conectar apuntes manu
 ## Por qué evita las capturas repetidas
 Usa la misma cuenta de InkDraft en tu iPad y al conectar el asistente. Abre el documento, espera a que aparezca **Synced** y pídele a ChatGPT o Claude que lea el documento completo. Cuando termines una corrección, espera otra vez a que aparezca **Synced** y pide en la misma conversación que lea las páginas modificadas. El asistente recibe imágenes de las páginas, no texto extraído por OCR. Algunas páginas grandes pueden enviarse comprimidas. No hace falta exportar otro PDF ni tomar otra captura.
 
+¿Trabajas con diapositivas o diagramas? Sigue el [ejemplo en español para anotar un PDF de clase en el iPad y revisar el cambio sin volver a subir el archivo](https://inkdraft.org/anotar-pdf-clase-ipad).
+
 ## Recursos abiertos para estudiantes
 - Skills de tutoría socrática y exportador Obsidian/Anki: [student-ai-study-loop](https://github.com/BradleyBrewington/student-ai-study-loop)
 - Benchmark reproducible de STEM manuscrito: [handwritten-stem-study-benchmark](https://github.com/BradleyBrewington/handwritten-stem-study-benchmark)
