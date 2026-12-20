@@ -26,6 +26,12 @@ Canonical pages: https://inkdraft.org/ipad-pdf-annotations-chatgpt-claude and ht
 2. Import the copy into InkDraft from Files or the iPad share sheet. Keep the original in your existing app. PDF import brings in the page as a background; make new Pencil marks in InkDraft. You can try this part without Cloud.
 3. If you want the connected check, [set up InkDraft Cloud and ChatGPT or Claude](../CONNECT.md). Wait for **Synced**, ask for a full read, then change one new mark. Wait for **Synced** again and ask the same chat what changed without telling it the answer. The PDF copy is not a live link to the source notebook.
 
+## Try the reread on a circuit diagram
+
+Use a non-sensitive diagram from your own notes. Draw a current arrow and write a short label in the margin. After **Synced**, ask the connected chat: **“Read my entire InkDraft document. What does the label say, and which way does the arrow point?”** Don’t put the answer in your message.
+
+Reverse the arrow and change the label. After **Synced** again, ask in the **same chat**: **“Reread the changed InkDraft page. What do the arrow and label show now?”** If the assistant repeats the old marks, ask for a full read and check that the correct document is still open on the iPad. For one quick question, a fresh screenshot of the changed area is simpler and doesn’t require pairing. The [Two-Read Challenge](https://bradleybrewington.github.io/inkdraft-mcp-docs/two-read-challenge/) makes that comparison explicit.
+
 ## Key InkDraft PDF facts & limits
 
 - Imports unlocked PDFs up to **50 MB** and **1,000 pages** from Files or the iPadOS Share sheet.
