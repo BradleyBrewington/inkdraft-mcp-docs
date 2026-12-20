@@ -45,7 +45,7 @@ function results(){
   const output=$('results');output.replaceChildren();
   for(const t of run.trials){const el=document.createElement('article');el.className='result-card';const title=document.createElement('h2');title.textContent=name(t.method);const p=document.createElement('p');
     const matches=new Set(t.rounds.filter(r=>r.result==='match').map(r=>r.round)).size;
-    p.textContent=`${t.status==='completed'?'Completed':'Blocked: '+t.blockReason}. ${matches}/2 reads matched; ${t.rounds.filter(r=>r.result==='stale').length} old-code responses. ${Math.round(t.elapsedMs/1000)} seconds including setup and retries.`;
+    p.textContent=`${t.status==='completed'?'Completed':'Blocked: '+t.blockReason}. ${matches}/2 reads matched; ${t.rounds.filter(r=>r.result==='stale').length} old-code responses. ${Math.round(t.elapsedMs/1000)} seconds in the challenge, including its setup screen and retries. Time spent installing or pairing before Start is not included.`;
     el.append(title,p);output.append(el);}
   if(run.qa){const p=document.createElement('p');p.className='notice';p.textContent='SYNTHETIC UI QA — exclude this session from participant results.';output.prepend(p);}show('result');
 }
