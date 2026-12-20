@@ -28,6 +28,8 @@ Canonical pages: https://inkdraft.org/ipad-pdf-annotations-chatgpt-claude and ht
 
 ## Try the reread on a circuit diagram
 
+**Set up on iPad first.** [Download InkDraft from the U.S. App Store](https://apps.apple.com/us/app/inkdraft/id6814674280), then follow the [pairing guide](https://inkdraft.org/connect) for ChatGPT or Claude. Writing locally is free; the connected exercise requires InkDraft Cloud and the same InkDraft account on the iPad and in the connector.
+
 Use a non-sensitive diagram from your own notes. Draw a current arrow and write a short label in the margin. After **Synced**, ask the connected chat: **“Read my entire InkDraft document. What does the label say, and which way does the arrow point?”** Don’t put the answer in your message.
 
 Reverse the arrow and change the label. After **Synced** again, ask in the **same chat**: **“Reread the changed InkDraft page. What do the arrow and label show now?”** If the assistant repeats the old marks, ask for a full read and check that the correct document is still open on the iPad. For one quick question, a fresh screenshot of the changed area is simpler and doesn’t require pairing. The [Two-Read Challenge](https://bradleybrewington.github.io/inkdraft-mcp-docs/two-read-challenge/) makes that comparison explicit.
