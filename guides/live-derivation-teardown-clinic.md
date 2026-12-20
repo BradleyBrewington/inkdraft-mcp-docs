@@ -13,10 +13,10 @@ We run small, non-promotional **20-minute live workflow clinics** (3–5 iPad le
 
 ## Option A: Try the 5-Minute Self-Serve Two-Read Challenge Now
 
-Open the **[Interactive Two-Read Challenge](../two-read-challenge/)** in your browser (100% client-side JavaScript; zero cookies, zero accounts, zero telemetry):
+Open the **[Interactive Two-Read Challenge](../two-read-challenge/)** in your browser (no account needed for the challenge page; it runs locally without cookies or telemetry):
 
 1. Write a random 6-character `READ CHECK` code on a blank iPad page and ask ChatGPT or Claude to read it.
-2. Erase the code, write a new one, and time how long it takes your assistant to verify the **updated** ink—comparing manual screenshot upload against a connected **[InkDraft for iPad](https://inkdraft.org)** MCP session (`get_document_changes`).
+2. Erase the code, write a new one, and ask for a reread in the same chat. Compare a fresh screenshot with a synced **[InkDraft for iPad](https://inkdraft.org)** reread. The challenge checks whether the answer reflects the new ink, not which tool ran. Its timer excludes installation and pairing done before Start.
 3. Download your local timing/blocker JSON if you want to inspect or share it.
 
 ---
