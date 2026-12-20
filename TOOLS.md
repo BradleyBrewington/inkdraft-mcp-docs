@@ -40,4 +40,6 @@ switches the shared slot after sync.
 | `resync_required` | Discard the old baseline and perform a new full read |
 | Only text or some pages arrive | Ensure the host passes image blocks to a vision model and follows continuation |
 
+**For MCP client developers:** HTTP 200 does not mean a read succeeded. Check for a JSON-RPC `error` or MCP result `isError: true` before processing pages ([MCP error handling](https://modelcontextprotocol.io/specification/2026-07-28/server/tools#error-handling)). A full read is ready for use only after collecting all returned batches and reaching `complete: true`. If a batch fails or pages are missing, do not answer as if you read the whole document. For local troubleshooting, record response status, completion flag, and image count without copying page images, document titles, account details, or tokens into logs.
+
 Request templates with full JSON-RPC envelopes: [examples/mcp-call-examples.txt](examples/mcp-call-examples.txt).
