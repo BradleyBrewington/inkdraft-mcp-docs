@@ -47,18 +47,23 @@ This repository contains public documentation, not the server implementation or 
 - **Handwritten STEM Study-Loop Benchmark:** https://github.com/BradleyBrewington/handwritten-stem-study-benchmark · [Hugging Face Dataset](https://huggingface.co/datasets/Bradley-Brewington/handwritten-stem-study-loop-benchmark)
 - **Localized student guides:** [日本語 (JA)](guides/ipad-handwriting-ai-ja.md) · [Español (ES)](guides/ipad-handwriting-ai-es.md) · [Deutsch (DE)](guides/ipad-handwriting-ai-de.md) · [한국어 (KO)](guides/ipad-handwriting-ai-ko.md)
 
-## Side-by-side: iPad handwriting MCP & AI options (checked November 28, 2026)
+## Side-by-side: iPad handwriting MCP & AI options
+
+Goodnotes, Notability, Penlog, Roundhand and InkDraft connector details checked December 22, 2026; other entries last checked November 28, 2026.
 
 | Option | Runs on | What Claude / ChatGPT gets | Best fit |
 |---|---|---|---|
 | **InkDraft** (`org.inkdraft/inkdraft`) | Hosted remote MCP (no Mac needed) | Rendered page images of the open synced iPad document, not an OCR transcript; read-only, including changed-page reads | Math, physics, diagrams, sketches & annotated PDFs that you revise and recheck repeatedly with your own ChatGPT/Claude |
-| **Goodnotes official connector** | Hosted (Claude & ChatGPT) | Create-only: drafts new documents/whiteboards; Goodnotes says it cannot read or analyze existing notes | Generating new study guides into Goodnotes |
+| **[Goodnotes official connector](https://support.goodnotes.com/hc/en-us/articles/15790373823887-Use-Goodnotes-in-ChatGPT-and-Claude)** | Hosted (Claude & ChatGPT) | Create-only: drafts new documents/whiteboards; Goodnotes says it cannot read or analyze existing notes | Generating new study guides into Goodnotes |
 | **Community Mac bridges** (`goodnotes-mcp`, `notability-mcp`, `apple-notes-mcp`) | Local Mac reading iCloud/SQLite files | Usually OCR text search indexes or local exports | Whole-library search when you keep a Mac running |
-| **Notability connector** | Hosted (paid plan) | Searches & reads notes, summaries and audio transcripts (OCR vs. image format undocumented) | Searching across a full Notability library |
+| **[Notability connector](https://support.gingerlabs.com/en-us/articles/18567238-connect-notability-to-claude-chatgpt-and-other-ai-apps)** | Hosted (paid plan) | Searches and reads notes, recognized handwriting, text in PDFs/images, summaries and audio transcripts; original page-image delivery is not specified | Searching across a full Notability library |
 | **[Penlog MCP](https://penlog.app/docs/tools/)** (`mcp.penlog.app`) | Hosted (Pro) | Searchable journal OCR and optional task write-back; a direct page read includes signed PNG/PDF links, while the ChatGPT compatibility fetch is documented as OCR text | Finding past entries and carrying tasks forward |
+| **[Roundhand](https://apps.apple.com/us/app/roundhand/id6836423349)** | Hosted MCP; iPadOS 17+ | Vendor describes page images and transcribed text from selected folders; fresh same-chat changed-image behavior is not independently verified. Release notes also describe optional write-back. | Selected-folder sharing, with connector behavior and permissions checked before use |
 | **Apple Math Notes / Goodnotes Math Assist / CollaNote** | On-device / vendor AI | Vendor's built-in solver or in-app AI panel (not your external Claude/ChatGPT chat via MCP) | Quick arithmetic (Math Notes) or staying inside one notebook app |
 
-*Trademarks: Goodnotes, Notability, Apple Notes, Math Notes, CollaNote, Penlog, MyScript, Nebo, MarginNote, Mathpix, iPad, Apple Pencil, ChatGPT, Claude and Gemini are trademarks of their respective owners. InkDraft is independent and not affiliated with them.*
+Goodnotes [announced a separate MCP server planned for Q1 2027](https://www.goodnotes.com/blog/goodnotes-windows-hp-announcement). It is not the current consumer connector; iPad availability, original-image payloads and rereads after an edit have not been established. See the [full MCP comparison](guides/ipad-handwriting-mcp-servers.md) for source links and limitations.
+
+*Trademarks: Goodnotes, Notability, Apple Notes, Math Notes, CollaNote, Penlog, Roundhand, MyScript, Nebo, MarginNote, Mathpix, iPad, Apple Pencil, ChatGPT, Claude and Gemini are trademarks of their respective owners. InkDraft is independent and not affiliated with them.*
 
 ## When InkDraft fits — and when it does not
 
@@ -80,6 +85,8 @@ This repository contains public documentation, not the server implementation or 
 - **ChatGPT:** Install at https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457.
 - **Codex CLI:** `codex mcp add inkdraft --url https://inkdraft-accounts-565660877538.us-central1.run.app/mcp --oauth-client-id https://inkdraft.org/oauth/codex-client.json` then `codex mcp login inkdraft --scopes paper.read,offline_access`.
 - **Gemini CLI:** Configure `~/.gemini/settings.json` with `clientId: "https://inkdraft.org/oauth/gemini-cli-client.json"` and run `/mcp auth inkdraft`. This recipe assumes you already have supported Gemini CLI model access. Gemini CLI model access and InkDraft MCP authorization are separate; this is not a verified end-to-end integration. [Google lists which Gemini CLI access paths remain available](https://developers.googleblog.com/an-important-update-transitioning-gemini-cli-to-antigravity-cli/).
+
+**First-use check:** On a fresh, non-sensitive circuit sketch, draw a labeled arrow. After linking your account and syncing that document, ask in the connected chat: `Read the full open InkDraft document. Which way does the labeled arrow point?` Wait for the full read, reverse that arrow in InkDraft, and wait for **Synced**. In the same conversation ask: `Read the changed page and tell me which way the arrow points now.` Don't tell the assistant the new direction in the prompt. Compare the answer against the actual page; if it cannot see the edit, ask for a new full read. This is a self-check, not a guaranteed result. [More setup help](https://inkdraft.org/connect).
 
 Full setup details: [CONNECT.md](CONNECT.md) · Five read-only tools: [TOOLS.md](TOOLS.md) · Request examples: [JSON-RPC request examples](examples/mcp-call-examples.txt) · [CHANGELOG.md](CHANGELOG.md).
 
