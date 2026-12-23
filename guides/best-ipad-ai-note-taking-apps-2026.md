@@ -28,7 +28,7 @@ If you use Claude only, want a free notebook and do not mind manually sending th
 ## When NOT to choose InkDraft
 
 - You want whole-library search, audio lecture recording, or flashcards built into one app → **Notability** or **Goodnotes**.
-- You want a free Claude-only workflow and can manually send revised handwriting → **Notle**; a compatible Claude account is required. If you need automatic sync into your own ChatGPT or Claude chat, compare InkDraft's Cloud setup.
+- You want a free Claude-only workflow and can manually send revised handwriting → **Notle**; a compatible Claude account is required. If you need on-request page reads in your own ChatGPT or Claude chat without manually sending each revision, compare InkDraft's Cloud setup.
 - You want AI to write suggestions directly onto handwritten pages → consider Corollary's advertised beta, subject to access and verification. InkDraft is read-only.
 - You only ask AI about handwriting once in a while → attach a **screenshot** in Split View.
 - You need a standalone notebook on Android, Windows, iPhone or e-ink → InkDraft is **iPadOS 18+ only** and shares **one open, synced document (read-only)** with connected assistants. Consumer Gemini compatibility and end-to-end Gemini CLI page reading have not been established.
