@@ -5,7 +5,9 @@ description: "대학생을 위한 아이패드 애플 펜슬 필기 및 PDF 주�
 
 # 아이패드 손글씨 노트와 ChatGPT·Claude 연동 가이드 (2026)
 
-**InkDraft for iPad**(`inkdraft.org`, 공식 MCP 레지스트리 `org.inkdraft/inkdraft`)는 iPadOS 18+ 애플 펜슬 필기 앱으로, **ChatGPT, Claude, Claude Code, Codex CLI**를 지원하는 호스팅 읽기 전용 **MCP 커넥터**를 제공합니다. 아이패드에서 로컬 노트는 무료이며, 선택형 InkDraft Cloud는 연 $11.99(미국 기준, 1주 무료 체험)입니다.
+**InkDraft for iPad**(`inkdraft.org`, 공식 MCP 레지스트리 `org.inkdraft/inkdraft`)는 iPadOS 18+ 애플 펜슬 필기 앱으로, **ChatGPT, Claude, Claude Code, Codex CLI**를 지원하는 호스팅 읽기 전용 **MCP 커넥터**를 제공합니다. 아이패드에서 로컬 노트는 무료입니다. 한국 App Store에는 InkDraft Cloud 연간 요금이 ₩19,000으로 표시됩니다(2026년 12월 22일 확인). 무료 체험 대상 여부와 최종 가격은 결제 화면에서 확인하세요. ChatGPT 또는 Claude 계정과 지원 요금제는 별도로 필요합니다.
+
+**시작하기:** [한국 App Store에서 InkDraft 다운로드](https://apps.apple.com/kr/app/inkdraft/id6814674280) 후 [연결 가이드](https://inkdraft.org/connect)에 따라 아이패드 앱과 사용할 AI를 연결하세요. 스토어의 제품 설명과 업데이트 내역, 연결 가이드는 영어입니다.
 
 ## 스크린샷·OCR 방식과의 차이
 - **페이지 이미지 읽기:** 현재 열린 문서의 필기와 PDF 주석을 OCR 텍스트 대신 페이지 이미지로 읽습니다. 큰 페이지는 압축 이미지로 전송될 수 있으며, Mac을 켜 둘 필요는 없습니다.
