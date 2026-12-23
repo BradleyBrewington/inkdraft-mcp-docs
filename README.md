@@ -49,7 +49,7 @@ This repository contains public documentation, not the server implementation or 
 
 ## Side-by-side: iPad handwriting MCP & AI options
 
-Goodnotes, Notability, Penlog, Roundhand and InkDraft connector details checked December 22, 2026; other entries last checked November 28, 2026.
+Goodnotes, Notability, Notle, Penlog, Roundhand and InkDraft connector details checked December 22, 2026; other entries last checked November 28, 2026.
 
 | Option | Runs on | What Claude / ChatGPT gets | Best fit |
 |---|---|---|---|
@@ -59,11 +59,12 @@ Goodnotes, Notability, Penlog, Roundhand and InkDraft connector details checked 
 | **[Notability connector](https://support.gingerlabs.com/en-us/articles/18567238-connect-notability-to-claude-chatgpt-and-other-ai-apps)** | Hosted (paid plan) | Searches and reads notes, recognized handwriting, text in PDFs/images, summaries and audio transcripts; original page-image delivery is not specified | Searching across a full Notability library |
 | **[Penlog MCP](https://penlog.app/docs/tools/)** (`mcp.penlog.app`) | Hosted (Pro) | Searchable journal OCR and optional task write-back; a direct page read includes signed PNG/PDF links, while the ChatGPT compatibility fetch is documented as OCR text | Finding past entries and carrying tasks forward |
 | **[Roundhand](https://apps.apple.com/us/app/roundhand/id6836423349)** | Hosted MCP; iPadOS 17+ | Vendor describes page images and transcribed text from selected folders; fresh same-chat changed-image behavior is not independently verified. Release notes also describe optional write-back. | Selected-folder sharing, with connector behavior and permissions checked before use |
+| **[Notle](https://apps.apple.com/us/app/notle-handwritten-notes/id6837076829)** | iPadOS 17+; hosted custom Claude connector | Manually send new work, a selected section or a whole page; images of steps in writing order and the boxed answer. Claude can also add practice-problem images or PDFs, not alter your handwriting. | Free Claude-only handwriting checks where tapping Send each time is acceptable; no automatic changed-page sync or ChatGPT integration documented. [Setup and retention](https://notle.ai/support) |
 | **Apple Math Notes / Goodnotes Math Assist / CollaNote** | On-device / vendor AI | Vendor's built-in solver or in-app AI panel (not your external Claude/ChatGPT chat via MCP) | Quick arithmetic (Math Notes) or staying inside one notebook app |
 
 Goodnotes [announced a separate MCP server planned for Q1 2027](https://www.goodnotes.com/blog/goodnotes-windows-hp-announcement). It is not the current consumer connector; iPad availability, original-image payloads and rereads after an edit have not been established. See the [full MCP comparison](guides/ipad-handwriting-mcp-servers.md) for source links and limitations.
 
-*Trademarks: Goodnotes, Notability, Apple Notes, Math Notes, CollaNote, Penlog, Roundhand, MyScript, Nebo, MarginNote, Mathpix, iPad, Apple Pencil, ChatGPT, Claude and Gemini are trademarks of their respective owners. InkDraft is independent and not affiliated with them.*
+*Trademarks: Goodnotes, Notability, Notle, Apple Notes, Math Notes, CollaNote, Penlog, Roundhand, MyScript, Nebo, MarginNote, Mathpix, iPad, Apple Pencil, ChatGPT, Claude and Gemini are trademarks of their respective owners. InkDraft is independent and not affiliated with them.*
 
 ## When InkDraft fits — and when it does not
 
