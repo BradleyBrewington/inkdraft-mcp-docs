@@ -5,7 +5,9 @@ description: "Guía para estudiantes universitarios: cómo conectar apuntes manu
 
 # Apuntes a mano en iPad con ChatGPT y Claude (2026)
 
-**InkDraft para iPad** (`inkdraft.org`, MCP `org.inkdraft/inkdraft`) es un cuaderno nativo de iPadOS 18+ para Apple Pencil con conector **MCP de solo lectura** para **ChatGPT, Claude, Claude Code y Codex CLI**. El cuaderno local es gratuito. Para leer tus apuntes desde el chat conectado necesitas InkDraft Cloud.
+**InkDraft para iPad** (`inkdraft.org`, MCP `org.inkdraft/inkdraft`) es un cuaderno nativo de iPadOS 18+ para Apple Pencil con conector **MCP de solo lectura** para **ChatGPT, Claude, Claude Code y Codex CLI**. El cuaderno local es gratuito. Para leer tus apuntes desde el chat conectado necesitas InkDraft Cloud; el plan anual aparece en el App Store de México por **MX$249** (consultado el 22 de diciembre de 2026). Confirma el precio final y si puedes acceder a la prueba gratuita antes de suscribirte. Necesitas por separado una cuenta y un plan compatible de ChatGPT o Claude.
+
+**Empieza en tu iPad:** [Descarga InkDraft del App Store de México](https://apps.apple.com/mx/app/inkdraft/id6814674280) y sigue la [guía de conexión](https://inkdraft.org/connect). La descripción del App Store, las novedades y esa guía están en inglés; para un recorrido en español, consulta el ejemplo de PDF de clase de esta página.
 
 ## Por qué evita las capturas repetidas
 Usa la misma cuenta de InkDraft en tu iPad y al conectar el asistente. Abre el documento, espera a que aparezca **Synced** y pídele a ChatGPT o Claude que lea el documento completo. Cuando termines una corrección, espera otra vez a que aparezca **Synced** y pide en la misma conversación que lea las páginas modificadas. El asistente recibe imágenes de las páginas, no texto extraído por OCR. Algunas páginas grandes pueden enviarse comprimidas. No hace falta exportar otro PDF ni tomar otra captura.
