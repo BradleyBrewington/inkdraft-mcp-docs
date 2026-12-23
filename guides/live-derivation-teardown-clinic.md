@@ -7,13 +7,15 @@ description: "Open small-group workflow sessions and self-serve iPad freshness b
 
 Most AI math demos cherry-pick clean, typed one-liners. Real self-study—whether in an **adult math circle**, **Open Source Society University (OSSU)**, **MIT OCW**, or post-grad exam prep—looks like two pages of crossed-out integrals, sign slips, and revised diagrams on an iPad.
 
-We run small, non-promotional **20-minute live workflow clinics** (3–5 iPad learners at a time) and host a **self-serve client-side benchmark** to test where handwritten AI verification actually helps—and where it breaks.
+The InkDraft team offers small **20-minute live workflow clinics** by request (3–5 iPad learners at a time) and hosts a **self-serve client-side benchmark** to test where handwritten AI verification actually helps—and where it breaks. InkDraft makes the notebook; participation does not require a review or a purchase.
 
 ---
 
 ## Option A: Try the 5-Minute Self-Serve Two-Read Challenge Now
 
 Open the **[Interactive Two-Read Challenge](../two-read-challenge/)** in your browser (no account needed for the challenge page; it runs locally without cookies or telemetry):
+
+**Before the connector comparison:** [Install InkDraft on your iPad](https://apps.apple.com/us/app/inkdraft/id6814674280) (iPadOS 18+) and [connect ChatGPT or Claude](https://inkdraft.org/connect). Synced document reads need InkDraft Cloud and a separate compatible assistant account; the local notebook is free. You can test screenshots without linking. The consumer Gemini app does not support the InkDraft connector, so it cannot complete this two-method comparison.
 
 1. Write a random 6-character `READ CHECK` code on a blank iPad page and ask ChatGPT or Claude to read it.
 2. Erase the code, write a new one, and ask for a reread in the same chat. Compare a fresh screenshot with a synced **[InkDraft for iPad](https://inkdraft.org)** reread. The challenge checks whether the answer reflects the new ink, not which tool ran. Its timer excludes installation and pairing done before Start.
