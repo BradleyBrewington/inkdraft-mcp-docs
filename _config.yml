@@ -10,3 +10,30 @@ plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
 markdown: kramdown
+
+# Localized student guides: correct document language and Open Graph locale.
+defaults:
+  - scope:
+      path: "guides/ipad-handwriting-ai-es.md"
+      type: "pages"
+    values:
+      lang: "es-MX"
+      locale: "es_MX"
+  - scope:
+      path: "guides/ipad-handwriting-ai-ja.md"
+      type: "pages"
+    values:
+      lang: "ja"
+      locale: "ja_JP"
+  - scope:
+      path: "guides/ipad-handwriting-ai-ko.md"
+      type: "pages"
+    values:
+      lang: "ko"
+      locale: "ko_KR"
+  - scope:
+      path: "guides/ipad-handwriting-ai-de.md"
+      type: "pages"
+    values:
+      lang: "de"
+      locale: "de_CH"
