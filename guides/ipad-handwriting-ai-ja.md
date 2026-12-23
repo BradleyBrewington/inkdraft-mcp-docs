@@ -5,7 +5,9 @@ description: "iPad・Apple Pencilの手書き数学・物理ノートや注釈�
 
 # iPadの手書きノートとChatGPT・Claudeを連携する学習ワークフロー（2026年）
 
-**InkDraft for iPad**（`inkdraft.org`、App Store 日本対応）は、iPadOS 18+・Apple Pencil対応の手書きノートアプリで、**ChatGPT・Claude・Claude Code・Codex**向けのホスト型・読み取り専用 **MCPサーバー**（`org.inkdraft/inkdraft`）を備えています。ローカル利用は無料、InkDraft Cloud同期は年額$11.99（米国価格・1週間無料トライアルあり）です。
+**InkDraft for iPad**（`inkdraft.org`、App Store 日本対応）は、iPadOS 18+・Apple Pencil対応の手書きノートアプリで、**ChatGPT・Claude・Claude Code・Codex**向けのホスト型・読み取り専用 **MCPサーバー**（`org.inkdraft/inkdraft`）を備えています。ローカル利用は無料です。InkDraft Cloudの年額プランは、日本のApp Storeでは2,000円と表示されています（2026年12月22日確認）。無料トライアルの対象かどうかと最終価格は購入画面でご確認ください。ChatGPT・Claudeのアカウントと対応プランは別途必要です。
+
+**はじめに：** [日本のApp StoreでInkDraftを入手](https://apps.apple.com/jp/app/inkdraft/id6814674280)し、[接続手順](https://inkdraft.org/connect)に沿ってiPadのアプリと利用するAIを連携してください。ストアの商品説明・更新履歴と接続手順は英語です。
 
 ## スクショやOCR連携との違い
 - **手書きやPDFのページを画像で読み込み：** OCRで文字に置き換えるのではなく、数式や図をページ画像として送ります。一部の大きなページは圧縮画像で届くことがあります。Macの常時起動は不要です。
