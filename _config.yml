@@ -37,3 +37,9 @@ defaults:
     values:
       lang: "de"
       locale: "de_CH"
+  - scope:
+      path: "guides/ipad-handwriting-ai-pt-br.md"
+      type: "pages"
+    values:
+      lang: "pt-BR"
+      locale: "pt_BR"
