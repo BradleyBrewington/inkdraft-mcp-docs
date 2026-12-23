@@ -35,7 +35,8 @@ switches the shared slot after sync.
 | Situation | What to do |
 |---|---|
 | HTTP 401 / insufficient scope | Reauthorize through the host's normal flow with `paper.read` |
-| `status: "empty"` | No synced document; open one on iPad and wait for Synced |
+| Profile works, but document access is unavailable | Check `cloudAccess` and `signInMethod` using `get_profile`. In InkDraft on iPad, confirm the matching account and active InkDraft Cloud (restore an existing purchase if needed), then open a document and wait for Synced. See the [setup and purchase-recovery steps](CONNECT.md#already-subscribed-but-cloud-looks-inactive). Do not repeat a denied read without resolving the cause. |
+| `status: "empty"` or unexpected document | Compare the connected profile with the intended iPad account and sign-in method; open the intended document and wait for Synced. Do not search other accounts. |
 | `revision_conflict` | The document changed mid-read; discard partial results and restart `get_full_document` without a cursor |
 | `resync_required` | Discard the old baseline and perform a new full read |
 | Only text or some pages arrive | Ensure the host passes image blocks to a vision model and follows continuation |
