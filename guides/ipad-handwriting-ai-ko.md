@@ -11,7 +11,7 @@ description: "대학생을 위한 아이패드 애플 펜슬 필기 및 PDF 주�
 
 ## 스크린샷·OCR 방식과의 차이
 - **페이지 이미지 읽기:** 현재 열린 문서의 필기와 PDF 주석을 OCR 텍스트 대신 페이지 이미지로 읽습니다. 큰 페이지는 압축 이미지로 전송될 수 있으며, Mac을 켜 둘 필요는 없습니다.
-- **수정 후 변경 페이지만 재확인:** 아이패드와 커넥터에서 같은 InkDraft 계정을 사용하고, InkDraft Cloud로 열린 문서가 **Synced** 상태가 될 때까지 기다리세요. 먼저 ChatGPT 또는 Claude 대화에서 문서 전체를 읽도록 요청하고 완료될 때까지 기다리세요. 수정한 뒤 다시 **Synced**가 되면 같은 대화에서 변경된 페이지를 읽어 달라고 요청하세요. 스크린샷을 다시 올릴 필요가 없습니다.
+- **수정 후 변경 페이지만 재확인:** 아이패드의 **Account & connections**에서 InkDraft Cloud를 활성화하거나 기존 구독을 복원하세요. 커넥터를 인증할 때 아이패드에서 사용한 것과 같은 InkDraft 계정 및 로그인 방식(Apple, Google 또는 이메일)을 사용하세요. 이메일 주소가 같아도 로그인 방식이 다르면 다른 InkDraft 계정이 열릴 수 있습니다. ChatGPT나 Claude 자체 계정의 이메일 주소는 달라도 됩니다. 열린 문서가 **Synced** 상태가 될 때까지 기다리세요. 먼저 ChatGPT 또는 Claude 대화에서 문서 전체를 읽도록 요청하고 완료될 때까지 기다리세요. 수정한 뒤 다시 **Synced**가 되면 같은 대화에서 변경된 페이지를 읽어 달라고 요청하세요. 스크린샷을 다시 올릴 필요가 없습니다.
 
 ## 학생용 오픈소스 자료
 - 소크라테스 튜터 스킬 & Obsidian/Anki 변환 CLI: [student-ai-study-loop](https://github.com/BradleyBrewington/student-ai-study-loop)
