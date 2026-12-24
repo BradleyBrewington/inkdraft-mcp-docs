@@ -2,7 +2,7 @@
 
 **Found InkDraft in ChatGPT or Claude? Start on your iPad.** Adding the connector does not install the iPad app or give the assistant a document to read.
 
-[**Download InkDraft for iPad from the App Store**](https://apps.apple.com/us/app/inkdraft/id6814674280). Open InkDraft, sign in, and activate or restore InkDraft Cloud. Open a document and wait for **Synced**. Back in ChatGPT or Claude, connect using the same InkDraft account and sign-in method, enable InkDraft in the chat, and ask: *Read my entire InkDraft document.*
+[**Download InkDraft for iPad from the App Store**](https://apps.apple.com/us/app/inkdraft/id6814674280). Open InkDraft and sign in. Before starting a new InkDraft Cloud trial or subscription for assistant access, check the intended assistant account as described below. Activate or restore InkDraft Cloud, then open a document and wait for **Synced**. Back in ChatGPT or Claude, connect using the same InkDraft account and sign-in method, enable InkDraft in the chat, and ask: *Read my entire InkDraft document.*
 
 **Does the listing mention TestFlight?** No TestFlight invitation is needed for the public App Store version in supported regions. Use the App Store link above, then return to your assistant to connect.
 
@@ -13,6 +13,8 @@ Canonical page: [Connect InkDraft](https://inkdraft.org/connect). This guide als
 Sign into the **same InkDraft sign-in method** (Apple, Google, or email) and account on your iPad and when connecting your assistant. Your ChatGPT or Claude account can use a different email. Apple, Google and email sign-ins create separate InkDraft accounts even when they share an email address.
 
 ## 1. Start on your iPad
+
+**Before starting a new Cloud trial:** While signed in to the ChatGPT or Claude account and workspace you actually plan to use, open the [InkDraft ChatGPT listing](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457) or [InkDraft Claude listing](https://claude.ai/directory/inkdraft). Check that you can install/connect InkDraft, or that it is already available in your account. This is an availability check only, not proof that pairing or reading works. If the control is missing or disabled, try the supported web interface, check your account or workspace requirements, or use screenshot upload for a one-off question without pairing. Do not start a new InkDraft Cloud subscription just to troubleshoot a missing provider control. See [ChatGPT availability help](https://help.openai.com/en/articles/20001497-troubleshooting-plugins-and-apps-in-chatgpt) or [Claude connector help](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claudes-capabilities). If you already have InkDraft Cloud, use the restore guidance below instead of purchasing again.
 
 1. [Get InkDraft from the App Store](https://apps.apple.com/us/app/inkdraft/id6814674280) (requires iPadOS 18 or later). If the App Store says InkDraft is unavailable, check [regional availability](https://inkdraft.org/facts) before setting up the connector.
 2. Sign in and open **Account & connections**. The local notebook is free. Sync and assistant reads use InkDraft Cloud ($11.99/year in the U.S.; a one-week trial for eligible new subscribers).
