@@ -3,6 +3,10 @@ description: "Public MCP reference, setup guides, and task-fit comparisons for I
 url: "https://bradleybrewington.github.io"
 baseurl: "/inkdraft-mcp-docs"
 theme: minima
+# Keep the primary navigation focused on setup, with all guides linked from the homepage and sitemap.
+header_pages:
+  - CONNECT.md
+  - TOOLS.md
 exclude:
   - lhm.plugin.json
   - server.json
