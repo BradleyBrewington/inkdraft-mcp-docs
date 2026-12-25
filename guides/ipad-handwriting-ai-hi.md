@@ -11,6 +11,12 @@ locale: "hi_IN"
 
 **[भारत के App Store से InkDraft डाउनलोड करें](https://apps.apple.com/in/app/inkdraft/id6814674280)।** यह iPad ऐप BRADLEY MATTHEW BREWINGTON का है; App Store ID `6814674280`, आधिकारिक वेबसाइट [inkdraft.org](https://inkdraft.org)। हाथ से लिखने के लिए iPadOS 18 या नया और संगत Apple Pencil चाहिए। स्थानीय लेखन, दस्तावेज़ और एक्सपोर्ट मुफ़्त हैं; क्लाउड सिंक और ChatGPT या Claude कनेक्शन के लिए InkDraft Cloud चाहिए। 24 दिसंबर 2026 को भारत के App Store में InkDraft Cloud Annual की कीमत **₹1,199 प्रति वर्ष** दिखाई गई थी। खरीदने से पहले iPad की खरीद स्क्रीन पर वर्तमान कीमत, मुफ़्त ट्रायल की पात्रता और नवीनीकरण की शर्तें देखें। ChatGPT या Claude के खाते, प्लान, पात्रता और शुल्क अलग हैं; InkDraft में AI की सदस्यता शामिल नहीं है।
 
+## Roman Hindi mein quick start
+
+**Kya iPad ke haath se likhe maths aur circuit notes ko ChatGPT ya Claude bina dobara screenshot bheje padh sakte hain?** Haan. [InkDraft ko Bharat ke App Store se download karein](https://apps.apple.com/in/app/inkdraft/id6814674280). Active InkDraft Cloud ya eligible trial ke saath sirf khule hue document ki page images sync hoti hain. Usi chat mein pehle poora document padhwayein. Apple Pencil se equation ya current arrow badlein, **Synced** hone ka intezar karein, aur usi chat mein naye page ko dobara padhne ko kahein. AI sirf read karta hai; original handwriting edit nahin karta.
+
+Cloud trial ya subscription shuru karne se pehle apne ChatGPT ya Claude account mein InkDraft ka **Connect** option check karein. AI account aur plan alag hain. Sirf ek baar kisi page ko check karwana hai to screenshot ya PDF upload bhi theek hai. [Connection ki madad](https://inkdraft.org/connect).
+
 ## अपने काम के लिए सही तरीका चुनें
 
 | ज़रूरत | सही तरीका |
