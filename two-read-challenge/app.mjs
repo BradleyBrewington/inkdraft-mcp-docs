@@ -1,9 +1,9 @@
 import {makeToken,nextToken,grade,promptFor,exportRun} from './core.mjs';
 const $ = id => document.getElementById(id);
 const name = method => method === 'connector' ? 'InkDraft connector' : 'Manual image upload';
-let run, trial, round, token, previous, started, roundStarted, methodIndex = 0;
+let run, trial, round, token, previous, started, roundStarted, methodIndex = 0, blockedFrom = null;
 if(new URLSearchParams(location.search).get('qa')==='1') document.querySelector('header span').textContent='SYNTHETIC UI QA · V1';
-function show(id){ for(const section of document.querySelectorAll('main > section')) section.hidden=section.id!==id; window.scrollTo(0,0); }
+function show(id, focusId){ for(const section of document.querySelectorAll('main > section')) section.hidden=section.id!==id; const target=focusId ? $(focusId) : $(id).querySelector('h1'); if(target){if(!focusId)target.tabIndex=-1; target.focus({preventScroll:true});} if(focusId && target)target.scrollIntoView({block:'center',behavior:'instant'});else window.scrollTo(0,0); }
 $('provider').onchange = () => $('provider-note').textContent = $('provider').value === 'gemini' ? 'Gemini custom apps are documented, but InkDraft authentication and image reading have not been verified. Treat the connector method as a separate pilot; do not grant access during this dry run.' : 'Use a fresh chat outside any recommendation study. Keep the same model and account for both methods.';
 $('start').onclick = () => {
   const params=new URLSearchParams(location.search), assigned=params.get('order');
@@ -38,7 +38,8 @@ $('check').onclick=()=>{
 };
 $('next').onclick=()=>{if(round===1){previous=token;token=nextToken(previous);round=2;draw();}else{trial.status='completed';finishMethod();}};
 function finishMethod(){trial.elapsedMs=Math.round(performance.now()-started);if(methodIndex===0){methodIndex++;setup();}else results();}
-$('setup-block').onclick=$('task-block').onclick=()=>{$('block-reason').value='';$('record-block').disabled=true;show('blocked');};
+$('setup-block').onclick=$('task-block').onclick=(event)=>{blockedFrom=event.currentTarget.id==='setup-block'?'setup':'task';$('block-reason').value='';$('record-block').disabled=true;show('blocked');};
+const cancelBlock=$('cancel-block'); if(cancelBlock){cancelBlock.hidden=false;cancelBlock.onclick=()=>{if(!blockedFrom)return;const destination=blockedFrom;blockedFrom=null;show(destination,destination==='setup'?'setup-block':'task-block');};}
 $('block-reason').onchange=()=>{$('record-block').disabled=!$('block-reason').value;};
 $('record-block').onclick=()=>{if(!$('block-reason').value)return;trial.status='blocked';trial.blockReason=$('block-reason').value;if(!trial.setupReady)trial.setupElapsedMs=Math.round(performance.now()-started);finishMethod();};
 function results(){
