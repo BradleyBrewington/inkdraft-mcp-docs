@@ -98,7 +98,9 @@ This legacy recipe assumes [supported Gemini CLI model access](https://developer
 
 ## Check that a new edit is visible
 
-Try this on a practice page rather than on private notes:
+Try this on a practice page rather than on private notes. A blank InkDraft document works; no PDF is required. If you want to test the PDF annotation workflow too, download this [optional one-page practice PDF](practice/inkdraft-first-read-practice.pdf) on your iPad to Files. In InkDraft, open the document navigator, return to **Documents** if necessary, tap **+**, choose **Import PDF**, and select the file. The practice page contains no answers; write your own marks.
+
+**Existing users:** InkDraft syncs the currently open document. Opening or importing this practice document can replace the snapshot shared with already-connected chats. Only do this if you intend to switch the shared document, and reopen your original document and wait for **Synced** when you are done. No purchase or reconnect is needed if you already have active Cloud and a working connector.
 
 1. Write a short label and draw an arrow on the iPad. Wait for **Synced**.
 2. In a chat with InkDraft enabled, ask: *Read my entire InkDraft document. What does my handwritten label say, and which way does the arrow point?* Check that it reads both marks correctly before continuing.
