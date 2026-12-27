@@ -6,7 +6,13 @@
 
 **Does the listing mention TestFlight?** No TestFlight invitation is needed for the public App Store version in supported regions. Use the App Store link above, then return to your assistant to connect.
 
-On a computer? Open this guide on your iPad to install the app and sync a document. You can then return to ChatGPT or Claude on your computer for the chat. Without the iPad app and a synced document, the connector has nothing to read.
+<h2 id="open-on-ipad">On your computer? Open InkDraft on your iPad</h2>
+
+Scan this code with the **Camera app on your iPad**, then open the Apple App Store result. The code goes directly to Apple's InkDraft listing, not a sign-in page or tracking service. If you are already on your iPad, [tap to open the App Store listing](https://apps.apple.com/app/inkdraft/id6814674280) instead. Availability and pricing depend on your App Store region.
+
+<a href="https://apps.apple.com/app/inkdraft/id6814674280"><img src="assets/inkdraft-ipad-app-store-qr.png" width="246" height="246" alt="QR code for the InkDraft iPad App Store listing; tap the image or the text link instead if already on the iPad"></a>
+
+Open InkDraft, complete the steps below and wait for Synced. Then return to your ChatGPT or Claude conversation on your computer. Without the iPad app and a synced document, the connector has nothing to read.
 
 Canonical page: [Connect InkDraft](https://inkdraft.org/connect). This guide also includes separate developer recipes for Claude Code and Codex CLI, plus an unverified legacy Gemini CLI recipe.
 
