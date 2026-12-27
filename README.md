@@ -48,6 +48,8 @@ This repository contains public documentation, not the server implementation or 
 - **Handwritten STEM Study-Loop Benchmark:** https://github.com/BradleyBrewington/handwritten-stem-study-benchmark · [Hugging Face Dataset](https://huggingface.co/datasets/Bradley-Brewington/handwritten-stem-study-loop-benchmark)
 - **Localized student guides:** [日本語 (JA)](guides/ipad-handwriting-ai-ja.md) · [Español (ES)](guides/ipad-handwriting-ai-es.md) · [Deutsch (DE)](guides/ipad-handwriting-ai-de.md) · [한국어 (KO)](guides/ipad-handwriting-ai-ko.md) · [Português (Brasil)](guides/ipad-handwriting-ai-pt-br.md) · [Français (Canada)](guides/ipad-handwriting-ai-fr-ca.md) · [繁體中文 (台灣)](guides/ipad-handwriting-ai-zh-tw.md) · [Bahasa Indonesia](guides/ipad-handwriting-ai-id.md) · [Türkçe (Türkiye)](guides/ipad-handwriting-ai-tr.md) · [Tiếng Việt (Việt Nam)](guides/ipad-handwriting-ai-vi.md) · [हिंदी (भारत)](guides/ipad-handwriting-ai-hi.md) · [ภาษาไทย (ประเทศไทย)](guides/ipad-handwriting-ai-th.md) · [Filipino (Pilipinas)](guides/ipad-handwriting-ai-fil-ph.md)
 
+**Interface language and handwriting:** InkDraft's own app interface is currently in English; the translated guides are setup help, not localized app interfaces. InkDraft sends original page images rather than an OCR transcript, so the connected assistant interprets the writing. You can write notes in other scripts and ask in your preferred language, but recognition quality varies by assistant, script and handwriting. Test a small sample before relying on it; accurate reading of every language is not guaranteed.
+
 ## Side-by-side: iPad handwriting MCP & AI options
 
 Goodnotes, Notability, Notle, Penlog, Roundhand and InkDraft connector details checked December 22, 2026; other entries last checked November 28, 2026.
