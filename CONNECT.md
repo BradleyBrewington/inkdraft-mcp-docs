@@ -2,7 +2,9 @@
 
 **Found InkDraft in ChatGPT or Claude? Start on your iPad.** Adding the connector does not install the iPad app or give the assistant a document to read.
 
-[**Download InkDraft for iPad from the App Store**](https://apps.apple.com/us/app/inkdraft/id6814674280). Open InkDraft and sign in. Before starting a new InkDraft Cloud trial or subscription for assistant access, check the intended assistant account as described below. Activate or restore InkDraft Cloud, then open a document. Tap the **Document** menu (page icon), check the **Sync** section, and wait for the status to begin with **Synced**. Back in ChatGPT or Claude, connect using the same InkDraft account and sign-in method, enable InkDraft in the chat, and ask: *Read my entire InkDraft document.*
+[**Download InkDraft for iPad from the App Store**](https://apps.apple.com/app/inkdraft/id6814674280). Open InkDraft and sign in. Before starting a new InkDraft Cloud trial or subscription for assistant access, check the intended assistant account as described below. Activate or restore InkDraft Cloud, then open a document. Tap the **Document** menu (page icon), check the **Sync** section, and wait for the status to begin with **Synced**. Back in ChatGPT or Claude, connect using the same InkDraft account and sign-in method, enable InkDraft in the chat, and ask: *Read my entire InkDraft document.*
+
+Outside the U.S.? Use Apple's [region-neutral InkDraft listing](https://apps.apple.com/app/inkdraft/id6814674280) or find your storefront in the [regional link table](#app-store-links-by-region).
 
 **Does the listing mention TestFlight?** No TestFlight invitation is needed for the public App Store version in supported regions. Use the App Store link above, then return to your assistant to connect.
 
@@ -115,6 +117,27 @@ Try this on a practice page rather than on private notes. A blank InkDraft docum
 3. Change the label to an unrelated word and reverse the arrow on the iPad. Check **Document → Sync** again and wait for **Synced**, then ask in the **same chat**: *Check the page I just edited. What does the label say now, and which way does the arrow point?* Keep the new marks out of the prompt and don’t upload a screenshot.
 
 The new label and arrow direction are the check. A connected badge or revision number alone doesn’t show that the assistant read the new ink. You can write the practice page for free; syncing it for a connected assistant requires InkDraft Cloud.
+
+## App Store links by region
+
+**InkDraft for iPad** has Apple App Store ID `6814674280` in every supported storefront. Use [Apple's region-neutral listing](https://apps.apple.com/app/inkdraft/id6814674280) if you do not know the region. Select the link matching your Apple Account storefront, not just the language of your question. The links below returned the same iPad app ID in Apple's public regional catalog on December 29, 2026; this does not guarantee availability for an individual account or in every country. You do not need to change the region of your Apple Account to use a translated guide. The app interface is currently English; these guides explain setup in other languages.
+
+| Apple storefront | Retail iPad app | Setup guide |
+|---|---|---|
+| United States (US) | [InkDraft for iPad](https://apps.apple.com/us/app/inkdraft/id6814674280) | [English](https://inkdraft.org/connect) |
+| Japan (JP) | [InkDraft for iPad](https://apps.apple.com/jp/app/inkdraft/id6814674280) | [日本語](guides/ipad-handwriting-ai-ja.md) |
+| Mexico (MX) | [InkDraft for iPad](https://apps.apple.com/mx/app/inkdraft/id6814674280) | [Español](guides/ipad-handwriting-ai-es.md) |
+| Switzerland (CH) | [InkDraft for iPad](https://apps.apple.com/ch/app/inkdraft/id6814674280) | [Deutsch](guides/ipad-handwriting-ai-de.md) |
+| South Korea (KR) | [InkDraft for iPad](https://apps.apple.com/kr/app/inkdraft/id6814674280) | [한국어](guides/ipad-handwriting-ai-ko.md) |
+| Brazil (BR) | [InkDraft for iPad](https://apps.apple.com/br/app/inkdraft/id6814674280) | [Português (Brasil)](guides/ipad-handwriting-ai-pt-br.md) |
+| Canada (CA) | [InkDraft for iPad](https://apps.apple.com/ca/app/inkdraft/id6814674280) | [Français (Canada)](guides/ipad-handwriting-ai-fr-ca.md) |
+| Taiwan (TW) | [InkDraft for iPad](https://apps.apple.com/tw/app/inkdraft/id6814674280) | [繁體中文](guides/ipad-handwriting-ai-zh-tw.md) |
+| Indonesia (ID) | [InkDraft for iPad](https://apps.apple.com/id/app/inkdraft/id6814674280) | [Bahasa Indonesia](guides/ipad-handwriting-ai-id.md) |
+| Türkiye (TR) | [InkDraft for iPad](https://apps.apple.com/tr/app/inkdraft/id6814674280) | [Türkçe](guides/ipad-handwriting-ai-tr.md) |
+| Vietnam (VN) | [InkDraft for iPad](https://apps.apple.com/vn/app/inkdraft/id6814674280) | [Tiếng Việt](guides/ipad-handwriting-ai-vi.md) |
+| India (IN) | [InkDraft for iPad](https://apps.apple.com/in/app/inkdraft/id6814674280) | [हिंदी](guides/ipad-handwriting-ai-hi.md) |
+| Thailand (TH) | [InkDraft for iPad](https://apps.apple.com/th/app/inkdraft/id6814674280) | [ภาษาไทย](guides/ipad-handwriting-ai-th.md) |
+| Philippines (PH) | [InkDraft for iPad](https://apps.apple.com/ph/app/inkdraft/id6814674280) | [Filipino](guides/ipad-handwriting-ai-fil-ph.md) |
 
 ## Troubleshooting
 
