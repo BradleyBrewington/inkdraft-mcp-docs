@@ -15,7 +15,7 @@ description: "대학생을 위한 아이패드 애플 펜슬 필기 및 PDF 주�
 
 1. iPad에 InkDraft를 설치한 후 실제 사용할 계정에서 [ChatGPT의 InkDraft](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457) 또는 [Claude의 InkDraft](https://claude.ai/directory/inkdraft)를 열고 설치·연결 기능을 사용할 수 있는지 확인하세요. 커넥터를 추가한다고 iPad 앱이 설치되는 것은 아닙니다.
 2. 연결 버튼이 없거나 비활성화되어 있다면 [연결 가이드(영어)](https://inkdraft.org/connect)에서 계정 및 지원 환경을 확인하세요. 이 문제를 해결하려고 Cloud를 새로 구매하지 마세요. 이미 구독했다면 **Restore Purchases**(구매 복원)를 사용하고 다시 결제하지 마세요.
-3. Cloud가 활성화되었다면 같은 InkDraft 계정과 로그인 방식으로 연결하고 현재 열린 문서가 **Synced**(동기화 완료) 상태가 될 때까지 기다리세요.
+3. Cloud가 활성화되었다면 같은 InkDraft 계정과 로그인 방식으로 연결하고 현재 열린 문서의 **Document** 메뉴(페이지 아이콘)에서 **Sync**를 확인하고 **Synced**(동기화 완료) 상태가 될 때까지 기다리세요. 로컬에 저장되었거나 동기화 대기 중이라면 AI가 최신 페이지를 읽을 수 있는 상태인지 아직 확인되지 않은 것입니다.
 
 ## 스크린샷·OCR 방식과의 차이
 - **페이지 이미지 읽기:** 현재 열린 문서의 필기와 PDF 주석을 OCR 텍스트 대신 페이지 이미지로 읽습니다. 큰 페이지는 압축 이미지로 전송될 수 있으며, Mac을 켜 둘 필요는 없습니다.
