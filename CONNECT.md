@@ -2,7 +2,7 @@
 
 **Found InkDraft in ChatGPT or Claude? Start on your iPad.** Adding the connector does not install the iPad app or give the assistant a document to read.
 
-[**Download InkDraft for iPad from the App Store**](https://apps.apple.com/us/app/inkdraft/id6814674280). Open InkDraft and sign in. Before starting a new InkDraft Cloud trial or subscription for assistant access, check the intended assistant account as described below. Activate or restore InkDraft Cloud, then open a document and wait for **Synced**. Back in ChatGPT or Claude, connect using the same InkDraft account and sign-in method, enable InkDraft in the chat, and ask: *Read my entire InkDraft document.*
+[**Download InkDraft for iPad from the App Store**](https://apps.apple.com/us/app/inkdraft/id6814674280). Open InkDraft and sign in. Before starting a new InkDraft Cloud trial or subscription for assistant access, check the intended assistant account as described below. Activate or restore InkDraft Cloud, then open a document. Tap the **Document** menu (page icon), check the **Sync** section, and wait for the status to begin with **Synced**. Back in ChatGPT or Claude, connect using the same InkDraft account and sign-in method, enable InkDraft in the chat, and ask: *Read my entire InkDraft document.*
 
 **Does the listing mention TestFlight?** No TestFlight invitation is needed for the public App Store version in supported regions. Use the App Store link above, then return to your assistant to connect.
 
@@ -24,7 +24,7 @@ Sign into the **same InkDraft sign-in method** (Apple, Google, or email) and acc
 
 1. [Get InkDraft from the App Store](https://apps.apple.com/us/app/inkdraft/id6814674280) (requires iPadOS 18 or later). If the App Store says InkDraft is unavailable, check [regional availability](https://inkdraft.org/facts) before setting up the connector.
 2. Sign in. If the first-run **Connect your agent** screen is still open, tap **Start writing** to enter the notebook. Tap the person/account icon beside InkDraft above the paper to open **Account & connections**, then find **InkDraft Cloud**. The local notebook is free; sync and assistant reads need active Cloud access ($11.99/year in the U.S.; a one-week trial for eligible new subscribers). If Cloud access is already active, do not purchase again. If you have an existing purchase, tap **Restore Purchases**. Otherwise, after checking your intended assistant's availability above, choose the trial or subscription shown for your Apple Account if you want connected reading. You can keep writing locally without Cloud.
-3. Open or create a document, write with Apple Pencil or import a PDF, and wait for **Synced**. Only the currently open document is shared.
+3. Open or create a document and write with Apple Pencil or import a PDF. In the editor, tap the **Document** menu (page icon), then check the **Sync** section. Wait for the status to begin with **Synced**; a locally saved or pending status is not confirmation of a cloud update. Only the currently open document is shared.
 4. Choose the ChatGPT or Claude listing below, or review the separate developer setup recipes. Each connection is independent.
 
 ### Already subscribed but Cloud looks inactive?
@@ -110,9 +110,9 @@ Try this on a practice page rather than on private notes. A blank InkDraft docum
 
 **Existing users:** InkDraft syncs the currently open document. Opening or importing this practice document can replace the snapshot shared with already-connected chats. Only do this if you intend to switch the shared document, and reopen your original document and wait for **Synced** when you are done. No purchase or reconnect is needed if you already have active Cloud and a working connector.
 
-1. Write a short label and draw an arrow on the iPad. Wait for **Synced**.
+1. Write a short label and draw an arrow on the iPad. Check **Document → Sync** and wait for **Synced**.
 2. In a chat with InkDraft enabled, ask: *Read my entire InkDraft document. What does my handwritten label say, and which way does the arrow point?* Check that it reads both marks correctly before continuing.
-3. Change the label to an unrelated word and reverse the arrow on the iPad. Wait for **Synced** again, then ask in the **same chat**: *Check the page I just edited. What does the label say now, and which way does the arrow point?* Keep the new marks out of the prompt and don’t upload a screenshot.
+3. Change the label to an unrelated word and reverse the arrow on the iPad. Check **Document → Sync** again and wait for **Synced**, then ask in the **same chat**: *Check the page I just edited. What does the label say now, and which way does the arrow point?* Keep the new marks out of the prompt and don’t upload a screenshot.
 
 The new label and arrow direction are the check. A connected badge or revision number alone doesn’t show that the assistant read the new ink. You can write the practice page for free; syncing it for a connected assistant requires InkDraft Cloud.
 
