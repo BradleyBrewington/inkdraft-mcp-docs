@@ -23,7 +23,7 @@ function draw(){
   $('round-label').textContent=`READ ${round} OF 2`;$('method-badge').textContent=name(trial.method);
   $('round-title').textContent=round===1?'Give it something to read.':'Change the ink. Ask again.';
   $('draw-instructions').textContent=round===1?'On your blank test page, draw a box labeled READ CHECK. Handwrite the code below inside it.':'Erase the old code on the same page and handwrite the new code below. Keep the READ CHECK label and box.';
-  $('token').textContent=token;$('share-instructions').textContent=trial.method==='connector'?'Keep this document open in InkDraft. Wait for “Synced”, then send the prompt below in your connected chat. Do not attach an image.':'Capture a new image of your handwritten test page. Attach it to the prompt below in your assistant chat.';
+  $('token').textContent=token;$('share-instructions').textContent=trial.method==='connector'?(round===1?'Keep this document open in InkDraft. Tap Document (page icon) → Sync and wait for Synced. Send the prompt below in your connected chat for the full read. Do not attach an image.':'Keep the edited document open in InkDraft. Tap Document (page icon) → Sync and wait for Synced again. Send the prompt below in the same connected chat as the complete first read. Do not attach an image.'):'Capture a new image of your handwritten test page. Attach it to the prompt below in your assistant chat.';
   $('prompt').value=promptFor(trial.method,round);$('answer').value='';$('evidence').checked=false;$('feedback').textContent='';$('copy-status').textContent='';$('next').hidden=true;$('check').disabled=false;
   roundStarted=performance.now();show('task');
 }
@@ -33,7 +33,7 @@ $('check').onclick=()=>{
   const result=grade($('answer').value,token,previous);
   trial.rounds.push({round,result,attempt:trial.rounds.filter(r=>r.round===round).length+1,elapsedMs:Math.round(performance.now()-roundStarted)});
   $('answer').value='';$('evidence').checked=false;
-  $('feedback').textContent=result==='match'?'Code matches. This is a local check of the answer you entered.':result==='stale'?'That is the previous code. The response appears stale; make sure the page is synced or attach its latest image.':'Code does not match. Check the handwriting, the selected document and the new image read. You can retry or record a blocker.';
+  $('feedback').textContent=result==='match'?'Code matches. This is a local check of the answer you entered.':result==='stale'?'That is the previous code. The response appears stale; check Document → Sync for Synced in InkDraft, or attach the latest image for the upload method.':'Code does not match. Check the handwriting, the selected document and the new image read. You can retry or record a blocker.';
   if(result==='match'){$('check').disabled=true;$('next').hidden=false;$('next').textContent=round===1?'Generate the changed code':'Finish this method';}
 };
 $('next').onclick=()=>{if(round===1){previous=token;token=nextToken(previous);round=2;draw();}else{trial.status='completed';finishMethod();}};
