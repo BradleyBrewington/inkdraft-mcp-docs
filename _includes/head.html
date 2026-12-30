@@ -31,6 +31,22 @@ THE SOFTWARE.
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="apple-itunes-app" content="app-id=6814674280">
   {%- seo -%}
+  {%- comment -%}Language/market alternatives for the same localized iPad handwriting setup workflow. Keep each page self-canonical. The Filipino guide keeps its BCP 47 document language and ordinary navigation; fil is not an ISO 639-1 code accepted by Google's published hreflang rules.{%- endcomment -%}
+  {%- assign localized_guide_paths = "guides/ipad-handwriting-ai-de.md|guides/ipad-handwriting-ai-es.md|guides/ipad-handwriting-ai-fr-ca.md|guides/ipad-handwriting-ai-hi.md|guides/ipad-handwriting-ai-id.md|guides/ipad-handwriting-ai-ja.md|guides/ipad-handwriting-ai-ko.md|guides/ipad-handwriting-ai-pt-br.md|guides/ipad-handwriting-ai-th.md|guides/ipad-handwriting-ai-tr.md|guides/ipad-handwriting-ai-vi.md|guides/ipad-handwriting-ai-zh-tw.md" | split: "|" -%}
+  {%- if localized_guide_paths contains page.path %}
+  <link rel="alternate" hreflang="de-CH" href="https://bradleybrewington.github.io/inkdraft-mcp-docs/guides/ipad-handwriting-ai-de.html">
+  <link rel="alternate" hreflang="es-MX" href="https://bradleybrewington.github.io/inkdraft-mcp-docs/guides/ipad-handwriting-ai-es.html">
+  <link rel="alternate" hreflang="fr-CA" href="https://bradleybrewington.github.io/inkdraft-mcp-docs/guides/ipad-handwriting-ai-fr-ca.html">
+  <link rel="alternate" hreflang="hi-IN" href="https://bradleybrewington.github.io/inkdraft-mcp-docs/guides/ipad-handwriting-ai-hi.html">
+  <link rel="alternate" hreflang="id-ID" href="https://bradleybrewington.github.io/inkdraft-mcp-docs/guides/ipad-handwriting-ai-id.html">
+  <link rel="alternate" hreflang="ja-JP" href="https://bradleybrewington.github.io/inkdraft-mcp-docs/guides/ipad-handwriting-ai-ja.html">
+  <link rel="alternate" hreflang="ko-KR" href="https://bradleybrewington.github.io/inkdraft-mcp-docs/guides/ipad-handwriting-ai-ko.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://bradleybrewington.github.io/inkdraft-mcp-docs/guides/ipad-handwriting-ai-pt-br.html">
+  <link rel="alternate" hreflang="th-TH" href="https://bradleybrewington.github.io/inkdraft-mcp-docs/guides/ipad-handwriting-ai-th.html">
+  <link rel="alternate" hreflang="tr-TR" href="https://bradleybrewington.github.io/inkdraft-mcp-docs/guides/ipad-handwriting-ai-tr.html">
+  <link rel="alternate" hreflang="vi-VN" href="https://bradleybrewington.github.io/inkdraft-mcp-docs/guides/ipad-handwriting-ai-vi.html">
+  <link rel="alternate" hreflang="zh-TW" href="https://bradleybrewington.github.io/inkdraft-mcp-docs/guides/ipad-handwriting-ai-zh-tw.html">
+  {%- endif -%}
   <link rel="stylesheet" href="{{ "/assets/main.css" | relative_url }}">
   {%- feed_meta -%}
   {%- if jekyll.environment == 'production' and site.google_analytics -%}
