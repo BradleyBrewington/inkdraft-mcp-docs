@@ -30,6 +30,13 @@ description: "대학생을 위한 아이패드 애플 펜슬 필기 및 PDF 주�
 | 이전 노트, PDF, 녹음 기록에서 주제 찾기 | [Notability 공식 커넥터 안내](https://support.gingerlabs.com/en-us/articles/18567238-connect-notability-to-claude-chatgpt-and-other-ai-apps)는 지원 요금제에서 보관함 검색과 인식된 필기 및 녹음 텍스트 읽기를 설명합니다. 수정된 원본 페이지 이미지를 전송하는 기능은 해당 안내에 명시되어 있지 않습니다. |
 | 손으로 고친 수식이나 회로 화살표를 같은 대화에서 다시 확인하기 | InkDraft는 현재 열린 문서의 페이지 이미지를 읽기 전용으로 제공하고, 전체 읽기 이후 수정된 페이지를 다시 요청할 수 있게 합니다. |
 
+## 한국어로 검색할 때 발견되는 다른 선택지
+
+- [Monosemy(한국 App Store)](https://apps.apple.com/kr/app/id6783710489): 노트 안의 손글씨와 수식을 바탕으로 검색, 계산, 표와 그래프를 활용하는 앱입니다. 공식 스토어 설명에서 기존의 외부 ChatGPT 또는 Claude 대화로 수정된 원본 페이지를 다시 읽는 기능은 확인되지 않습니다.
+- [SynaPad(한국 App Store)](https://apps.apple.com/kr/app/id6833114401): 기기에서 필기하고 AI를 이용하는 노트 앱이며, 스토어 설명은 Mac을 통한 MCP 연결과 되돌릴 수 있는 페이지 작업을 안내합니다. Mac 없이 iPad에서만 기존 외부 ChatGPT 또는 Claude 대화로 수정한 페이지를 다시 읽는 방식은 이 설명에서 확인되지 않습니다.
+
+노트 앱 내부에서 AI 기능을 쓰는 것과 이미 사용 중인 외부 채팅에서 원본 페이지를 반복해서 읽는 것은 다른 방식입니다. 두 번째 방식이 필요하다면 지원 계정과 Cloud 이용 조건을 확인하고 [한국 App Store에서 InkDraft 다운로드](https://apps.apple.com/kr/app/inkdraft/id6814674280) 후 아래 방법을 시험해 볼 수 있습니다.
+
 ## 채팅에 직접 입력하여 한 페이지를 두 번 읽어 보기
 
 InkDraft는 항상 화면을 공유하거나 음성으로 대화하는 기능이 아닙니다. 연결된 ChatGPT 또는 Claude가 요청을 받을 때 현재 열린 동기화 문서를 읽습니다. AI는 펜으로 쓴 내용을 편집하거나 다른 문서를 자유롭게 검색할 수 없습니다.
