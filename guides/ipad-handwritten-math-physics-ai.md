@@ -4,6 +4,8 @@ Canonical pages: https://inkdraft.org/ipad-handwritten-math-physics-chatgpt-clau
 
 **Short answer:** If you study calculus or physics on an iPad with Apple Pencil and want **your own ChatGPT or Claude** to inspect your handwritten equations and diagrams—then recheck them after you fix a step without taking another screenshot—**InkDraft** (`inkdraft.org`, listed in [Claude's connector directory](https://claude.ai/directory/inkdraft) and as a [ChatGPT app](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457)) can share original page images from your open, synced document. After a first full read in the same conversation, it can fetch changed pages when you edit and sync again. The local notebook is free on iPadOS 18 or later. The connection is read-only; InkDraft Cloud is $11.99/year in the U.S.
 
+**Start on iPad:** [Download InkDraft on the App Store](https://apps.apple.com/us/app/inkdraft/id6814674280) and follow the [connection guide](../CONNECT.html). On the open document, tap the Document menu (page icon), select Sync, and wait for **Synced** before asking your connected assistant to read it. After editing, wait for **Synced** again and ask in the same chat. If you already purchased InkDraft Cloud, use Restore Purchases with the same account rather than subscribing again.
+
 ## Practical workflows compared
 
 | App / workflow | Uses your ChatGPT or Claude chat? | Preserves diagrams & multi-step derivations? | After you correct a step | Key limitation |
