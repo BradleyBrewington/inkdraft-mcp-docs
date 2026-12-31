@@ -24,9 +24,11 @@ locale: "zh_TW"
 | 以本機檔案為主，使用 Obsidian 管理知識庫 | [Obsidian](https://apps.apple.com/tw/app/obsidian-connected-notes/id1557175442) 和 [Inkidian for Obsidian](https://apps.apple.com/tw/app/inkidian-for-obsidian/id6820237250) 可讓手寫內容與 Markdown 放在同一個資料夾；AI 仍須透過適當的檔案或同步工具取得最新內容，並具備讀取相應格式的能力。 |
 | 讓已經連接的 ChatGPT 或 Claude 重新查看電路圖的箭頭、方程式或 PDF 註記 | InkDraft 的唯讀連接器可讀取目前開啟的同步文件影像，並在整份文件讀取完成後取得修改的頁面。大型頁面可能以壓縮影像傳送。 |
 
+**重讀辨識後的文字，與重讀原始頁面影像，是兩種不同的能力。** 如果你只需要搜尋舊筆記或摘要，現有的 Notability 連接器可能就足夠。若你需要看清楚箭頭方向、公式中的正負號或圖形位置，請確認助理能取得修改後的原始頁面影像，而不只是辨識文字。以下的箭頭練習可幫你檢查這個差異；即使助理能讀到最新文字，也不代表它已經看過原圖。
+
 ## 用一張練習頁確認是否真的能重讀
 
-1. 從[台灣 App Store 安裝 InkDraft](https://apps.apple.com/tw/app/inkdraft/id6814674280)，依照[連接指南](https://inkdraft.org/connect)登入並連接你的 AI。在 iPad 開啟 **Account & connections**（帳號圖示）。如果 Cloud 已啟用，請勿重複購買。若已有訂閱但 Cloud 顯示未啟用，請點選 **Restore Purchases**（回復購買項目）。尚未訂閱者，確認助理支援連接器後，再選擇畫面顯示的 Cloud 方案。授權連接器時，要使用同一個 InkDraft 帳號及登入方式（Apple、Google 或電子郵件）；同一個信箱使用不同方式登入有可能是不同的 InkDraft 帳號。ChatGPT 或 Claude 本身的帳號可以是不同信箱。
+1. 從[台灣 App Store 安裝 InkDraft](https://apps.apple.com/tw/app/inkdraft/id6814674280)，依照[連接指南](https://inkdraft.org/connect)登入並連接你的 AI。在 iPad 開啟 **Account & connections**（帳號圖示）。如果 Cloud 已啟用，請勿重複購買。若已有訂閱但 Cloud 顯示未啟用，請點選 **Restore Purchases**（回復購買項目）。尚未訂閱者，先在預計使用的 ChatGPT 或 Claude 帳號及工作區確認能連接 InkDraft；若看不到連接按鈕或被管理員停用，先查看[連接指南](https://inkdraft.org/connect)，不要為了解除限制而購買 Cloud。若 AI 回答提供美國 App Store 連結，Apple 帳號在台灣區時請使用[台灣 App Store 的 InkDraft](https://apps.apple.com/tw/app/inkdraft/id6814674280)，而不是切換商店地區。授權連接器時，要使用同一個 InkDraft 帳號及登入方式（Apple、Google 或電子郵件）；同一個信箱使用不同方式登入有可能是不同的 InkDraft 帳號。ChatGPT 或 Claude 本身的帳號可以是不同信箱。
 2. 新增一份不含私人資料的練習文件。畫一個電阻和電流方向箭頭，寫下相應的方程式。在 **Document** 選單（頁面圖示）的 **Sync** 區段查看同步狀態，等到顯示 **Synced**。僅儲存在本機或等待同步，還不能確認助理可以讀取最新頁面。接著啟用對話中的 InkDraft 連接器，然後問：「請讀取目前在 InkDraft 開啟的整份文件。描述頁面上實際看到的電流箭頭方向及方程式。」等首次讀取完成。
 3. 回 iPad，只將箭頭反向。再次等待 **Synced**，在同一個對話問：「請重讀 InkDraft 中有變更的頁面，說明電流箭頭的方向是否改變。不要根據上一個答案猜測。」
 4. 比對 AI 的說明與你剛改好的頁面。如果它沿用舊圖，確認同步狀態、帳號和連接器，再請它重新讀取；若沒有完整讀取基準，先要求讀取整份文件。AI 可能看錯筆跡、圖形或公式，請自行核對。
