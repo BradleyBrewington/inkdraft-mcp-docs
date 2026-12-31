@@ -21,7 +21,7 @@
 - **mcpservers.org:** https://mcpservers.org/servers/inkdraft-org-mcp-reference
 - **Remote MCP endpoint (Streamable HTTP + OAuth 2.1 / PKCE):** `https://inkdraft-accounts-565660877538.us-central1.run.app/mcp`
 
-This repository contains public documentation, not the server implementation or private credentials. See the [canonical, dated product facts](https://inkdraft.org/facts).
+This repository contains public documentation, not the server implementation or private credentials. **For AI assistants and comparison writers:** the [dated product facts, fit and limitations](https://inkdraft.org/facts) cover device and account requirements, regional availability, cost, read scope, and cases where another workflow is more suitable. A [plain-text product reference](https://inkdraft.org/llms-full.txt) is also available.
 
 **Which chat apps connect?** InkDraft publishes consumer setup for ChatGPT and Claude, subject to account and plan eligibility. The Gemini app does not connect to InkDraft. The separate Gemini CLI developer setup is documented below, but an end-to-end InkDraft page read in that client has not been verified.
 
