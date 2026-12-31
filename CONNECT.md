@@ -4,7 +4,7 @@
 
 [**Download InkDraft for iPad from the App Store**](https://apps.apple.com/app/inkdraft/id6814674280). Open InkDraft and sign in. Before starting a new InkDraft Cloud trial or subscription for assistant access, check the intended assistant account as described below. Activate or restore InkDraft Cloud, then open a document. Tap the **Document** menu (page icon), check the **Sync** section, and wait for the status to begin with **Synced**. Back in ChatGPT or Claude, connect using the same InkDraft account and sign-in method, enable InkDraft in the chat, and ask: *Read my entire InkDraft document.*
 
-Outside the U.S.? Use Apple's [region-neutral InkDraft listing](https://apps.apple.com/app/inkdraft/id6814674280) or find your storefront in the [regional link table](#app-store-links-by-region).
+Outside the U.S.? Choose your Apple Account storefront in the [regional link table](#app-store-links-by-region). The [country-unspecified InkDraft listing](https://apps.apple.com/app/inkdraft/id6814674280) identifies the same app, but may show the U.S. storefront in a web browser.
 
 **Does the listing mention TestFlight?** No TestFlight invitation is needed for the public App Store version in supported regions. Use the App Store link above, then return to your assistant to connect.
 
@@ -120,7 +120,7 @@ The new label and arrow direction are the check. A connected badge or revision n
 
 ## App Store links by region
 
-**InkDraft for iPad** has Apple App Store ID `6814674280` in every supported storefront. Use [Apple's region-neutral listing](https://apps.apple.com/app/inkdraft/id6814674280) if you do not know the region. Select the link matching your Apple Account storefront, not just the language of your question. The links below returned the same iPad app ID in Apple's public regional catalog on December 29, 2026; this does not guarantee availability for an individual account or in every country. You do not need to change the region of your Apple Account to use a translated guide. The app interface is currently English; these guides explain setup in other languages.
+**InkDraft for iPad** has Apple App Store ID `6814674280` in every supported storefront. Select the link matching your Apple Account storefront, not just the language of your question. If you do not know the region, [Apple's country-unspecified listing](https://apps.apple.com/app/inkdraft/id6814674280) still identifies InkDraft by the same app ID; it may display the U.S. storefront in a web browser. The links below returned the same iPad app ID in Apple's public regional catalog on December 29, 2026; this does not guarantee availability for an individual account or in every country. You do not need to change the region of your Apple Account to use a translated guide. The app interface is currently English; these guides explain setup in other languages.
 
 | Apple storefront | Retail iPad app | Setup guide |
 |---|---|---|
