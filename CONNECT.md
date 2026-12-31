@@ -42,7 +42,7 @@ Sign into the **same InkDraft sign-in method** (Apple, Google, or email) and acc
 3. Sign in with the same InkDraft method and account as your iPad and allow `paper.read`.
 4. Start a new chat and ask: *Read my entire InkDraft document.*
 
-If the link opens the general Plugins page instead, use the [Connect page](https://inkdraft.org/connect) in Safari and follow its ChatGPT button. If installed tools are unavailable, start a new chat and select InkDraft with `@`. Workspace policies can affect availability.
+If the link opens the general Plugins page instead, use the [Connect page](https://inkdraft.org/connect) in Safari and follow its ChatGPT button. If installed tools are unavailable, start a new chat and select InkDraft with `@`. Seeing the listing does not guarantee you can use its app: availability depends on your ChatGPT plan, workspace, role, region and interface. If Connect says **Disabled by admin**, ask your workspace administrator to enable the app; an InkDraft Cloud subscription will not remove that restriction. See [ChatGPT app availability](https://help.openai.com/en/articles/11487775-connectors-in-chatgpt).
 
 ## 3. Claude (claude.ai & Claude apps)
 
