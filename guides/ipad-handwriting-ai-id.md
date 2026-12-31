@@ -11,6 +11,8 @@ Saat mengerjakan rangkaian listrik atau matematika dengan Apple Pencil, arah pan
 
 **[Unduh InkDraft di App Store Indonesia](https://apps.apple.com/id/app/inkdraft/id6814674280)**. InkDraft for iPad (`inkdraft.org`) mendukung iPadOS 18 ke atas dan Apple Pencil. Catatan, pengelolaan dokumen, anotasi PDF, dan ekspor lokal gratis. InkDraft Cloud diperlukan untuk sinkronisasi dan koneksi ke asisten AI eksternal. App Store Indonesia menampilkan **Rp229.000 per tahun** untuk InkDraft Cloud Annual (diperiksa 24 Desember 2026). Harga aktual dan kelayakan uji coba gratis satu minggu mengikuti layar pembelian; langganan diperpanjang otomatis kecuali dibatalkan. Akun, paket, dan biaya ChatGPT atau Claude terpisah. InkDraft tidak termasuk langganan AI. Deskripsi produk di toko dan panduan koneksi resmi saat ini berbahasa Inggris.
 
+Jika jawaban AI menampilkan tautan App Store Amerika Serikat (`/us/`) atau harga dalam dolar AS, gunakan tautan **App Store Indonesia** di atas untuk memeriksa ketersediaan dan harga lokal. Pastikan Anda bisa menambahkan konektor di akun ChatGPT atau Claude yang akan digunakan sebelum memulai langganan Cloud.
+
 ## Aplikasi mana yang sesuai dengan kebutuhan?
 
 | Kebutuhan | Pilihan yang sesuai |
@@ -18,6 +20,7 @@ Saat mengerjakan rangkaian listrik atau matematika dengan Apple Pencil, arah pan
 | Menanyakan satu soal dari catatan | Unggah satu foto atau tangkapan layar ke ChatGPT atau Claude; tidak harus pindah aplikasi catatan. |
 | Membuat dokumen atau diagram baru lewat ChatGPT atau Claude | [Konektor resmi Goodnotes](https://support.goodnotes.com/hc/en-us/articles/15790373823887-Use-Goodnotes-in-ChatGPT-and-Claude) membuat dokumen baru untuk diimpor. Konektor saat ini tidak dapat menganalisis atau mengedit catatan yang sudah ada. |
 | Mencari kembali catatan lama atau transkrip di seluruh pustaka | [Konektor Notability](https://support.gingerlabs.com/en-us/articles/18567238-connect-notability-to-claude-chatgpt-and-other-ai-apps) memberikan akses baca ke teks hasil pengenalan tulisan tangan, teks PDF/gambar, dan transkrip pada paket yang memenuhi syarat. Dokumen baru atau yang diedit dapat memerlukan beberapa menit agar bisa ditemukan. Dokumentasinya tidak menjanjikan pengiriman gambar asli halaman yang berubah. |
+| Menelusuri catatan pengetahuan, artikel, dan video yang sudah disimpan | [Linko](https://linko.study/mcp) mendokumentasikan pencarian catatan, pembacaan teks yang tersimpan, dan opsi membuat atau mengubah catatan. [Panduan akses](https://linko.study/help/ai-tools) tidak mendokumentasikan pengambilan gambar asli halaman Apple Pencil yang baru dikoreksi. |
 | Membaca ulang arah panah atau persamaan pada halaman yang baru dikoreksi di chat yang sama | InkDraft memberikan gambar halaman yang dirender dari dokumen yang sedang terbuka dan tersinkronisasi, bukan sekadar teks OCR. Asisten dapat membaca halaman yang berubah setelah pembacaan lengkap pertama. Tidak perlu ekspor ulang, tangkapan layar, atau Mac yang terus menyala. |
 
 Goodnotes juga [mengumumkan rencana server MCP terpisah untuk kuartal pertama 2027](https://www.goodnotes.com/blog/goodnotes-windows-hp-announcement). Jangan menyamakan rencana tersebut dengan konektor yang tersedia saat ini; dukungan gambar asli halaman iPad dan pembacaan ulang setelah perubahan belum dikonfirmasi.
