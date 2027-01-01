@@ -2,6 +2,8 @@
 
 **Found InkDraft in ChatGPT or Claude? Start on your iPad.** Adding the connector does not install the iPad app or give the assistant a document to read.
 
+**Reading this on your phone?** InkDraft requires an iPad with iPadOS 18 or later; it does not run on iPhone or Android phones. Copy this guide's link and send it to yourself to open on your iPad, or on iPhone share the guide to your own iPad with AirDrop if available. Then open the App Store link below from your iPad.
+
 [**Download InkDraft for iPad from the App Store**](https://apps.apple.com/app/inkdraft/id6814674280). Open InkDraft and sign in. Before starting a new InkDraft Cloud trial or subscription for assistant access, check the intended assistant account as described below. Activate or restore InkDraft Cloud, then open a document. Tap the **Document** menu (page icon), check the **Sync** section, and wait for the status to begin with **Synced**. Back in ChatGPT or Claude, connect using the same InkDraft account and sign-in method, enable InkDraft in the chat, and ask: *Read my entire InkDraft document.*
 
 Outside the U.S.? Choose your Apple Account storefront in the [regional link table](#app-store-links-by-region). The [country-unspecified InkDraft listing](https://apps.apple.com/app/inkdraft/id6814674280) identifies the same app, but may show the U.S. storefront in a web browser.
